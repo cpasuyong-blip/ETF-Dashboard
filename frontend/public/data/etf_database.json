@@ -39,8 +39,8 @@
           },
           "volatility": 18.15,
           "maxDrawdown": -33.72,
-          "volume": 72919200,
-          "lastUpdate": "2026-11-26T04:34:34.369708"
+          "volume": 73112800,
+          "lastUpdate": "2026-11-27T04:38:34.558674"
         },
         {
           "ticker": "VOO",
@@ -77,8 +77,8 @@
           },
           "volatility": 18.21,
           "maxDrawdown": -33.99,
-          "volume": 14565800,
-          "lastUpdate": "2026-11-26T04:34:35.243350"
+          "volume": 14595800,
+          "lastUpdate": "2026-11-27T04:38:35.491820"
         },
         {
           "ticker": "IVV",
@@ -116,7 +116,7 @@
           "volatility": 18.26,
           "maxDrawdown": -33.9,
           "volume": 8262800,
-          "lastUpdate": "2026-11-26T04:34:36.169620"
+          "lastUpdate": "2026-11-27T04:38:36.451359"
         },
         {
           "ticker": "SPYM",
@@ -153,8 +153,8 @@
           },
           "volatility": 18.21,
           "maxDrawdown": -33.87,
-          "volume": 26366200,
-          "lastUpdate": "2026-11-26T04:34:37.120414"
+          "volume": 26401200,
+          "lastUpdate": "2026-11-27T04:38:37.366919"
         }
       ]
     },
@@ -197,8 +197,8 @@
           },
           "volatility": 22.97,
           "maxDrawdown": -35.12,
-          "volume": 81600300,
-          "lastUpdate": "2026-11-26T04:34:38.024347"
+          "volume": 81996700,
+          "lastUpdate": "2026-11-27T04:38:38.334530"
         },
         {
           "ticker": "QQQM",
@@ -235,8 +235,8 @@
           },
           "volatility": 22.64,
           "maxDrawdown": -35.04,
-          "volume": 8578500,
-          "lastUpdate": "2026-11-26T04:34:38.776178"
+          "volume": 8606000,
+          "lastUpdate": "2026-11-27T04:38:39.208394"
         },
         {
           "ticker": "ONEQ",
@@ -274,7 +274,7 @@
           "volatility": 22.17,
           "maxDrawdown": -35.23,
           "volume": 721000,
-          "lastUpdate": "2026-11-26T04:34:39.677016"
+          "lastUpdate": "2026-11-27T04:38:40.165903"
         },
         {
           "ticker": "TQQQ",
@@ -311,8 +311,8 @@
           },
           "volatility": 67.9,
           "maxDrawdown": -81.66,
-          "volume": 189272600,
-          "lastUpdate": "2026-11-26T04:34:40.519292"
+          "volume": 192851300,
+          "lastUpdate": "2026-11-27T04:38:41.125167"
         }
       ]
     },
@@ -356,7 +356,7 @@
           "volatility": 18.49,
           "maxDrawdown": -35.0,
           "volume": 5962500,
-          "lastUpdate": "2026-11-26T04:34:41.500880"
+          "lastUpdate": "2026-11-27T04:38:42.105101"
         },
         {
           "ticker": "SCHB",
@@ -394,7 +394,7 @@
           "volatility": 18.51,
           "maxDrawdown": -35.27,
           "volume": 14221200,
-          "lastUpdate": "2026-11-26T04:34:42.339794"
+          "lastUpdate": "2026-11-27T04:38:43.138611"
         },
         {
           "ticker": "ITOT",
@@ -432,7 +432,7 @@
           "volatility": 18.46,
           "maxDrawdown": -35.0,
           "volume": 3706200,
-          "lastUpdate": "2026-11-26T04:34:43.228015"
+          "lastUpdate": "2026-11-27T04:38:44.093084"
         },
         {
           "ticker": "VT",
@@ -470,7 +470,7 @@
           "volatility": 17.36,
           "maxDrawdown": -34.24,
           "volume": 3268800,
-          "lastUpdate": "2026-11-26T04:34:44.067597"
+          "lastUpdate": "2026-11-27T04:38:45.211572"
         },
         {
           "ticker": "DIA",
@@ -508,7 +508,7 @@
           "volatility": 17.68,
           "maxDrawdown": -36.7,
           "volume": 4714800,
-          "lastUpdate": "2026-11-26T04:34:45.125471"
+          "lastUpdate": "2026-11-27T04:38:46.234480"
         },
         {
           "ticker": "RSP",
@@ -545,8 +545,8 @@
           },
           "volatility": 18.35,
           "maxDrawdown": -39.04,
-          "volume": 13706400,
-          "lastUpdate": "2026-11-26T04:34:46.050030"
+          "volume": 13721200,
+          "lastUpdate": "2026-11-27T04:38:47.149378"
         }
       ]
     },
@@ -589,8 +589,8 @@
           },
           "volatility": 23.1,
           "maxDrawdown": -41.13,
-          "volume": 33293000,
-          "lastUpdate": "2026-11-26T04:34:46.999703"
+          "volume": 33322300,
+          "lastUpdate": "2026-11-27T04:38:48.129408"
         },
         {
           "ticker": "IWB",
@@ -628,7 +628,7 @@
           "volatility": 18.33,
           "maxDrawdown": -34.6,
           "volume": 1188900,
-          "lastUpdate": "2026-11-26T04:34:47.885876"
+          "lastUpdate": "2026-11-27T04:38:49.101502"
         },
         {
           "ticker": "IJH",
@@ -666,7 +666,7 @@
           "volatility": 21.24,
           "maxDrawdown": -42.18,
           "volume": 13165800,
-          "lastUpdate": "2026-11-26T04:34:48.814222"
+          "lastUpdate": "2026-11-27T04:38:50.088568"
         },
         {
           "ticker": "IJR",
@@ -704,7 +704,7 @@
           "volatility": 22.88,
           "maxDrawdown": -44.36,
           "volume": 3630400,
-          "lastUpdate": "2026-11-26T04:34:49.783111"
+          "lastUpdate": "2026-11-27T04:38:51.047464"
         },
         {
           "ticker": "VB",
@@ -742,7 +742,7 @@
           "volatility": 21.47,
           "maxDrawdown": -42.05,
           "volume": 777500,
-          "lastUpdate": "2026-11-26T04:34:50.626932"
+          "lastUpdate": "2026-11-27T04:38:52.023907"
         },
         {
           "ticker": "VO",
@@ -780,7 +780,7 @@
           "volatility": 18.95,
           "maxDrawdown": -39.37,
           "volume": 3646300,
-          "lastUpdate": "2026-11-26T04:34:51.541031"
+          "lastUpdate": "2026-11-27T04:38:53.012569"
         }
       ]
     },
@@ -823,8 +823,8 @@
           },
           "volatility": 25.67,
           "maxDrawdown": -33.56,
-          "volume": 19691800,
-          "lastUpdate": "2026-11-26T04:34:52.466397"
+          "volume": 19722400,
+          "lastUpdate": "2026-11-27T04:38:54.078529"
         },
         {
           "ticker": "VGT",
@@ -861,8 +861,8 @@
           },
           "volatility": 25.56,
           "maxDrawdown": -35.07,
-          "volume": 9293500,
-          "lastUpdate": "2026-11-26T04:34:53.351167"
+          "volume": 9312300,
+          "lastUpdate": "2026-11-27T04:38:54.999032"
         },
         {
           "ticker": "SOXX",
@@ -899,8 +899,8 @@
           },
           "volatility": 36.07,
           "maxDrawdown": -45.75,
-          "volume": 48474300,
-          "lastUpdate": "2026-11-26T04:34:54.253712"
+          "volume": 48968300,
+          "lastUpdate": "2026-11-27T04:38:55.938081"
         },
         {
           "ticker": "SMH",
@@ -937,8 +937,8 @@
           },
           "volatility": 34.66,
           "maxDrawdown": -45.3,
-          "volume": 14007200,
-          "lastUpdate": "2026-11-26T04:34:55.121333"
+          "volume": 14039500,
+          "lastUpdate": "2026-11-27T04:38:56.947912"
         },
         {
           "ticker": "ARKK",
@@ -976,7 +976,7 @@
           "volatility": 41.17,
           "maxDrawdown": -80.91,
           "volume": 6557100,
-          "lastUpdate": "2026-11-26T04:34:55.919576"
+          "lastUpdate": "2026-11-27T04:38:57.825787"
         },
         {
           "ticker": "IGV",
@@ -1013,8 +1013,8 @@
           },
           "volatility": 27.09,
           "maxDrawdown": -45.85,
-          "volume": 8728800,
-          "lastUpdate": "2026-11-26T04:34:56.815265"
+          "volume": 8753800,
+          "lastUpdate": "2026-11-27T04:38:58.756223"
         }
       ]
     },
@@ -1057,8 +1057,8 @@
           },
           "volatility": 22.08,
           "maxDrawdown": -42.86,
-          "volume": 38637700,
-          "lastUpdate": "2026-11-26T04:34:57.714429"
+          "volume": 38669900,
+          "lastUpdate": "2026-11-27T04:38:59.756200"
         },
         {
           "ticker": "XLV",
@@ -1096,7 +1096,7 @@
           "volatility": 16.81,
           "maxDrawdown": -28.4,
           "volume": 15511400,
-          "lastUpdate": "2026-11-26T04:34:58.606191"
+          "lastUpdate": "2026-11-27T04:39:00.771390"
         },
         {
           "ticker": "XLE",
@@ -1133,8 +1133,8 @@
           },
           "volatility": 29.7,
           "maxDrawdown": -66.81,
-          "volume": 26523200,
-          "lastUpdate": "2026-11-26T04:34:59.541548"
+          "volume": 26534900,
+          "lastUpdate": "2026-11-27T04:39:01.853834"
         },
         {
           "ticker": "XLI",
@@ -1172,7 +1172,7 @@
           "volatility": 20.22,
           "maxDrawdown": -42.33,
           "volume": 13052200,
-          "lastUpdate": "2026-11-26T04:35:00.462394"
+          "lastUpdate": "2026-11-27T04:39:02.831899"
         },
         {
           "ticker": "XLP",
@@ -1209,8 +1209,8 @@
           },
           "volatility": 15.03,
           "maxDrawdown": -24.51,
-          "volume": 23032500,
-          "lastUpdate": "2026-11-26T04:35:01.361612"
+          "volume": 23074900,
+          "lastUpdate": "2026-11-27T04:39:03.829858"
         },
         {
           "ticker": "XLY",
@@ -1248,7 +1248,7 @@
           "volatility": 22.42,
           "maxDrawdown": -39.67,
           "volume": 8579600,
-          "lastUpdate": "2026-11-26T04:35:02.332906"
+          "lastUpdate": "2026-11-27T04:39:04.970024"
         },
         {
           "ticker": "XLU",
@@ -1285,8 +1285,8 @@
           },
           "volatility": 19.2,
           "maxDrawdown": -36.07,
-          "volume": 21637400,
-          "lastUpdate": "2026-11-26T04:35:03.243550"
+          "volume": 21655800,
+          "lastUpdate": "2026-11-27T04:39:06.099455"
         },
         {
           "ticker": "XLB",
@@ -1324,7 +1324,7 @@
           "volatility": 20.81,
           "maxDrawdown": -37.27,
           "volume": 14292500,
-          "lastUpdate": "2026-11-26T04:35:04.203856"
+          "lastUpdate": "2026-11-27T04:39:07.074611"
         },
         {
           "ticker": "XLC",
@@ -1362,7 +1362,7 @@
           "volatility": 22.15,
           "maxDrawdown": -46.65,
           "volume": 5584900,
-          "lastUpdate": "2026-11-26T04:35:04.985328"
+          "lastUpdate": "2026-11-27T04:39:07.939982"
         },
         {
           "ticker": "XLRE",
@@ -1400,7 +1400,7 @@
           "volatility": 20.43,
           "maxDrawdown": -38.82,
           "volume": 8422600,
-          "lastUpdate": "2026-11-26T04:35:05.855683"
+          "lastUpdate": "2026-11-27T04:39:08.868425"
         },
         {
           "ticker": "IBB",
@@ -1438,7 +1438,7 @@
           "volatility": 23.21,
           "maxDrawdown": -39.82,
           "volume": 2148500,
-          "lastUpdate": "2026-11-26T04:35:06.772161"
+          "lastUpdate": "2026-11-27T04:39:09.795536"
         },
         {
           "ticker": "ITA",
@@ -1476,7 +1476,7 @@
           "volatility": 23.52,
           "maxDrawdown": -51.0,
           "volume": 2384300,
-          "lastUpdate": "2026-11-26T04:35:07.632850"
+          "lastUpdate": "2026-11-27T04:39:10.740776"
         },
         {
           "ticker": "KRE",
@@ -1514,7 +1514,7 @@
           "volatility": 31.68,
           "maxDrawdown": -55.03,
           "volume": 16175200,
-          "lastUpdate": "2026-11-26T04:35:08.503768"
+          "lastUpdate": "2026-11-27T04:39:11.675844"
         },
         {
           "ticker": "XBI",
@@ -1551,8 +1551,8 @@
           },
           "volatility": 31.93,
           "maxDrawdown": -63.89,
-          "volume": 12105600,
-          "lastUpdate": "2026-11-26T04:35:09.370686"
+          "volume": 12121000,
+          "lastUpdate": "2026-11-27T04:39:12.617212"
         },
         {
           "ticker": "XRT",
@@ -1590,7 +1590,7 @@
           "volatility": 27.38,
           "maxDrawdown": -47.02,
           "volume": 5705100,
-          "lastUpdate": "2026-11-26T04:35:10.244641"
+          "lastUpdate": "2026-11-27T04:39:13.563513"
         },
         {
           "ticker": "XOP",
@@ -1628,7 +1628,7 @@
           "volatility": 40.15,
           "maxDrawdown": -82.61,
           "volume": 2268500,
-          "lastUpdate": "2026-11-26T04:35:11.205538"
+          "lastUpdate": "2026-11-27T04:39:14.559514"
         },
         {
           "ticker": "XME",
@@ -1666,7 +1666,7 @@
           "volatility": 33.08,
           "maxDrawdown": -61.69,
           "volume": 1712000,
-          "lastUpdate": "2026-11-26T04:35:12.074744"
+          "lastUpdate": "2026-11-27T04:39:15.467836"
         },
         {
           "ticker": "XHB",
@@ -1704,7 +1704,7 @@
           "volatility": 27.93,
           "maxDrawdown": -49.57,
           "volume": 2241400,
-          "lastUpdate": "2026-11-26T04:35:12.930717"
+          "lastUpdate": "2026-11-27T04:39:16.502620"
         },
         {
           "ticker": "XSW",
@@ -1742,7 +1742,7 @@
           "volatility": 26.84,
           "maxDrawdown": -45.38,
           "volume": 72800,
-          "lastUpdate": "2026-11-26T04:35:13.817217"
+          "lastUpdate": "2026-11-27T04:39:17.387551"
         }
       ]
     },
@@ -1786,7 +1786,7 @@
           "volatility": 5.45,
           "maxDrawdown": -18.43,
           "volume": 8389700,
-          "lastUpdate": "2026-11-26T04:35:14.764013"
+          "lastUpdate": "2026-11-27T04:39:18.364354"
         },
         {
           "ticker": "TLT",
@@ -1823,8 +1823,8 @@
           },
           "volatility": 14.78,
           "maxDrawdown": -48.35,
-          "volume": 48928800,
-          "lastUpdate": "2026-11-26T04:35:15.757617"
+          "volume": 48998300,
+          "lastUpdate": "2026-11-27T04:39:19.364987"
         },
         {
           "ticker": "SHY",
@@ -1862,7 +1862,7 @@
           "volatility": 1.6,
           "maxDrawdown": -5.71,
           "volume": 6974800,
-          "lastUpdate": "2026-11-26T04:35:16.710102"
+          "lastUpdate": "2026-11-27T04:39:20.359915"
         },
         {
           "ticker": "BND",
@@ -1900,7 +1900,7 @@
           "volatility": 5.56,
           "maxDrawdown": -18.58,
           "volume": 10712500,
-          "lastUpdate": "2026-11-26T04:35:17.620288"
+          "lastUpdate": "2026-11-27T04:39:21.326424"
         },
         {
           "ticker": "LQD",
@@ -1938,7 +1938,7 @@
           "volatility": 8.7,
           "maxDrawdown": -24.95,
           "volume": 30620100,
-          "lastUpdate": "2026-11-26T04:35:18.647817"
+          "lastUpdate": "2026-11-27T04:39:22.342194"
         },
         {
           "ticker": "HYG",
@@ -1976,7 +1976,7 @@
           "volatility": 8.14,
           "maxDrawdown": -22.03,
           "volume": 53403700,
-          "lastUpdate": "2026-11-26T04:35:19.529726"
+          "lastUpdate": "2026-11-27T04:39:23.290373"
         },
         {
           "ticker": "JNK",
@@ -2014,7 +2014,7 @@
           "volatility": 8.15,
           "maxDrawdown": -22.89,
           "volume": 4486900,
-          "lastUpdate": "2026-11-26T04:35:20.514592"
+          "lastUpdate": "2026-11-27T04:39:24.240887"
         },
         {
           "ticker": "TIP",
@@ -2052,7 +2052,7 @@
           "volatility": 5.73,
           "maxDrawdown": -14.51,
           "volume": 2200800,
-          "lastUpdate": "2026-11-26T04:35:21.408147"
+          "lastUpdate": "2026-11-27T04:39:25.177381"
         },
         {
           "ticker": "IEF",
@@ -2090,7 +2090,7 @@
           "volatility": 6.63,
           "maxDrawdown": -23.92,
           "volume": 12866200,
-          "lastUpdate": "2026-11-26T04:35:22.367003"
+          "lastUpdate": "2026-11-27T04:39:26.147298"
         },
         {
           "ticker": "SGOV",
@@ -2127,8 +2127,8 @@
           },
           "volatility": 0.23,
           "maxDrawdown": -0.03,
-          "volume": 31437300,
-          "lastUpdate": "2026-11-26T04:35:23.125510"
+          "volume": 31710200,
+          "lastUpdate": "2026-11-27T04:39:26.961457"
         },
         {
           "ticker": "BIL",
@@ -2165,8 +2165,8 @@
           },
           "volatility": 0.25,
           "maxDrawdown": -0.21,
-          "volume": 11338100,
-          "lastUpdate": "2026-11-26T04:35:24.073366"
+          "volume": 11381300,
+          "lastUpdate": "2026-11-27T04:39:27.928898"
         },
         {
           "ticker": "TBIL",
@@ -2203,7 +2203,7 @@
           "volatility": 0.32,
           "maxDrawdown": -0.1,
           "volume": 3269000,
-          "lastUpdate": "2026-11-26T04:35:24.789534"
+          "lastUpdate": "2026-11-27T04:39:28.715731"
         },
         {
           "ticker": "EMB",
@@ -2241,7 +2241,7 @@
           "volatility": 9.86,
           "maxDrawdown": -28.74,
           "volume": 10680400,
-          "lastUpdate": "2026-11-26T04:35:25.693422"
+          "lastUpdate": "2026-11-27T04:39:29.716098"
         },
         {
           "ticker": "VCIT",
@@ -2278,8 +2278,8 @@
           },
           "volatility": 6.31,
           "maxDrawdown": -20.56,
-          "volume": 11702700,
-          "lastUpdate": "2026-11-26T04:35:26.615928"
+          "volume": 11730800,
+          "lastUpdate": "2026-11-27T04:39:30.660780"
         },
         {
           "ticker": "VCSH",
@@ -2317,7 +2317,7 @@
           "volatility": 3.36,
           "maxDrawdown": -12.86,
           "volume": 10299600,
-          "lastUpdate": "2026-11-26T04:35:27.503904"
+          "lastUpdate": "2026-11-27T04:39:31.576604"
         },
         {
           "ticker": "BIV",
@@ -2355,7 +2355,7 @@
           "volatility": 5.53,
           "maxDrawdown": -18.94,
           "volume": 4659400,
-          "lastUpdate": "2026-11-26T04:35:28.424493"
+          "lastUpdate": "2026-11-27T04:39:32.578925"
         },
         {
           "ticker": "MUB",
@@ -2393,7 +2393,7 @@
           "volatility": 4.96,
           "maxDrawdown": -13.68,
           "volume": 8135700,
-          "lastUpdate": "2026-11-26T04:35:29.326114"
+          "lastUpdate": "2026-11-27T04:39:33.525745"
         },
         {
           "ticker": "BNDX",
@@ -2431,7 +2431,7 @@
           "volatility": 4.1,
           "maxDrawdown": -16.23,
           "volume": 4279500,
-          "lastUpdate": "2026-11-26T04:35:30.156114"
+          "lastUpdate": "2026-11-27T04:39:34.414613"
         },
         {
           "ticker": "VMBS",
@@ -2469,7 +2469,7 @@
           "volatility": 5.5,
           "maxDrawdown": -17.46,
           "volume": 1510000,
-          "lastUpdate": "2026-11-26T04:35:31.214913"
+          "lastUpdate": "2026-11-27T04:39:35.385337"
         },
         {
           "ticker": "FLOT",
@@ -2507,7 +2507,7 @@
           "volatility": 4.15,
           "maxDrawdown": -13.54,
           "volume": 2441600,
-          "lastUpdate": "2026-11-26T04:35:32.153866"
+          "lastUpdate": "2026-11-27T04:39:36.284257"
         }
       ]
     },
@@ -2551,7 +2551,7 @@
           "volatility": 16.36,
           "maxDrawdown": -35.21,
           "volume": 1575200,
-          "lastUpdate": "2026-11-26T04:35:33.096745"
+          "lastUpdate": "2026-11-27T04:39:37.252019"
         },
         {
           "ticker": "SCHD",
@@ -2588,8 +2588,8 @@
           },
           "volatility": 16.82,
           "maxDrawdown": -33.37,
-          "volume": 26026100,
-          "lastUpdate": "2026-11-26T04:35:33.989534"
+          "volume": 26205000,
+          "lastUpdate": "2026-11-27T04:39:38.178696"
         },
         {
           "ticker": "HDV",
@@ -2627,7 +2627,7 @@
           "volatility": 15.84,
           "maxDrawdown": -37.04,
           "volume": 8778500,
-          "lastUpdate": "2026-11-26T04:35:34.851244"
+          "lastUpdate": "2026-11-27T04:39:39.134120"
         },
         {
           "ticker": "DVY",
@@ -2665,7 +2665,7 @@
           "volatility": 18.05,
           "maxDrawdown": -41.59,
           "volume": 468200,
-          "lastUpdate": "2026-11-26T04:35:35.713284"
+          "lastUpdate": "2026-11-27T04:39:40.040493"
         },
         {
           "ticker": "VIG",
@@ -2703,7 +2703,7 @@
           "volatility": 16.11,
           "maxDrawdown": -31.72,
           "volume": 1219000,
-          "lastUpdate": "2026-11-26T04:35:36.665521"
+          "lastUpdate": "2026-11-27T04:39:40.971387"
         },
         {
           "ticker": "DGRO",
@@ -2741,7 +2741,7 @@
           "volatility": 16.64,
           "maxDrawdown": -35.1,
           "volume": 2139700,
-          "lastUpdate": "2026-11-26T04:35:37.496565"
+          "lastUpdate": "2026-11-27T04:39:41.951718"
         },
         {
           "ticker": "DGRW",
@@ -2779,7 +2779,7 @@
           "volatility": 16.35,
           "maxDrawdown": -32.04,
           "volume": 1091200,
-          "lastUpdate": "2026-11-26T04:35:38.348812"
+          "lastUpdate": "2026-11-27T04:39:42.916025"
         },
         {
           "ticker": "SPYD",
@@ -2817,7 +2817,7 @@
           "volatility": 19.83,
           "maxDrawdown": -46.42,
           "volume": 1253100,
-          "lastUpdate": "2026-11-26T04:35:39.203388"
+          "lastUpdate": "2026-11-27T04:39:43.797333"
         },
         {
           "ticker": "NOBL",
@@ -2855,7 +2855,7 @@
           "volatility": 16.71,
           "maxDrawdown": -35.43,
           "volume": 1803800,
-          "lastUpdate": "2026-11-26T04:35:40.048652"
+          "lastUpdate": "2026-11-27T04:39:44.749446"
         },
         {
           "ticker": "SDY",
@@ -2893,7 +2893,7 @@
           "volatility": 17.16,
           "maxDrawdown": -36.7,
           "volume": 221000,
-          "lastUpdate": "2026-11-26T04:35:40.925136"
+          "lastUpdate": "2026-11-27T04:39:45.696056"
         },
         {
           "ticker": "FDVV",
@@ -2931,7 +2931,7 @@
           "volatility": 16.96,
           "maxDrawdown": -40.25,
           "volume": 709400,
-          "lastUpdate": "2026-11-26T04:35:41.713352"
+          "lastUpdate": "2026-11-27T04:39:46.531624"
         },
         {
           "ticker": "PFFD",
@@ -2969,7 +2969,7 @@
           "volatility": 12.66,
           "maxDrawdown": -30.93,
           "volume": 3826900,
-          "lastUpdate": "2026-11-26T04:35:42.573309"
+          "lastUpdate": "2026-11-27T04:39:47.414196"
         }
       ]
     },
@@ -3012,8 +3012,8 @@
           },
           "volatility": 10.82,
           "maxDrawdown": -13.71,
-          "volume": 6040600,
-          "lastUpdate": "2026-11-26T04:35:43.339248"
+          "volume": 6057400,
+          "lastUpdate": "2026-11-27T04:39:48.265052"
         },
         {
           "ticker": "JEPQ",
@@ -3049,8 +3049,8 @@
           },
           "volatility": 17.47,
           "maxDrawdown": -20.07,
-          "volume": 11255500,
-          "lastUpdate": "2026-11-26T04:35:44.104280"
+          "volume": 11341300,
+          "lastUpdate": "2026-11-27T04:39:49.093926"
         },
         {
           "ticker": "XYLD",
@@ -3088,7 +3088,7 @@
           "volatility": 14.25,
           "maxDrawdown": -33.46,
           "volume": 827700,
-          "lastUpdate": "2026-11-26T04:35:44.950937"
+          "lastUpdate": "2026-11-27T04:39:50.033400"
         },
         {
           "ticker": "QYLD",
@@ -3126,7 +3126,7 @@
           "volatility": 16.0,
           "maxDrawdown": -24.75,
           "volume": 11159900,
-          "lastUpdate": "2026-11-26T04:35:45.779819"
+          "lastUpdate": "2026-11-27T04:39:50.947896"
         },
         {
           "ticker": "RYLD",
@@ -3164,7 +3164,7 @@
           "volatility": 16.85,
           "maxDrawdown": -41.52,
           "volume": 1158000,
-          "lastUpdate": "2026-11-26T04:35:46.589974"
+          "lastUpdate": "2026-11-27T04:39:51.792756"
         },
         {
           "ticker": "DIVO",
@@ -3176,7 +3176,7 @@
           "currentDate": "2026-11-25",
           "expenseRatio": 0.55,
           "aum": 8008647168,
-          "dividendYield": 6.68,
+          "dividendYield": 6.2,
           "returns": {
             "1W": 3.07,
             "1M": -4.33,
@@ -3202,7 +3202,7 @@
           "volatility": 14.69,
           "maxDrawdown": -30.04,
           "volume": 1180100,
-          "lastUpdate": "2026-11-26T04:35:47.452370"
+          "lastUpdate": "2026-11-27T04:39:52.684024"
         },
         {
           "ticker": "SPYI",
@@ -3214,7 +3214,7 @@
           "currentDate": "2026-11-25",
           "expenseRatio": 0.68,
           "aum": 12465787904,
-          "dividendYield": 13.78,
+          "dividendYield": 12.73,
           "returns": {
             "1W": 3.74,
             "1M": -4.78,
@@ -3239,7 +3239,7 @@
           "volatility": 13.16,
           "maxDrawdown": -16.47,
           "volume": 3698800,
-          "lastUpdate": "2026-11-26T04:35:48.218340"
+          "lastUpdate": "2026-11-27T04:39:53.482773"
         }
       ]
     },
@@ -3282,7 +3282,7 @@
           "volatility": 45.71,
           "maxDrawdown": -49.52,
           "volume": 528700,
-          "lastUpdate": "2026-11-26T04:35:48.948418"
+          "lastUpdate": "2026-11-27T04:39:54.298487"
         },
         {
           "ticker": "NVDY",
@@ -3319,7 +3319,7 @@
           "volatility": 41.56,
           "maxDrawdown": -44.86,
           "volume": 2323400,
-          "lastUpdate": "2026-11-26T04:35:49.660930"
+          "lastUpdate": "2026-11-27T04:39:55.119354"
         },
         {
           "ticker": "AMZY",
@@ -3356,7 +3356,7 @@
           "volatility": 26.23,
           "maxDrawdown": -23.69,
           "volume": 454900,
-          "lastUpdate": "2026-11-26T04:35:50.383288"
+          "lastUpdate": "2026-11-27T04:39:55.953262"
         },
         {
           "ticker": "MSFO",
@@ -3393,7 +3393,7 @@
           "volatility": 22.33,
           "maxDrawdown": -29.65,
           "volume": 27700,
-          "lastUpdate": "2026-11-26T04:35:51.109879"
+          "lastUpdate": "2026-11-27T04:39:56.752362"
         },
         {
           "ticker": "APLY",
@@ -3430,7 +3430,7 @@
           "volatility": 21.48,
           "maxDrawdown": -31.09,
           "volume": 98000,
-          "lastUpdate": "2026-11-26T04:35:52.811393"
+          "lastUpdate": "2026-11-27T04:39:58.792371"
         },
         {
           "ticker": "CONY",
@@ -3467,7 +3467,7 @@
           "volatility": 60.2,
           "maxDrawdown": -71.15,
           "volume": 378100,
-          "lastUpdate": "2026-11-26T04:35:53.543777"
+          "lastUpdate": "2026-11-27T04:39:59.670363"
         },
         {
           "ticker": "YMAG",
@@ -3479,7 +3479,7 @@
           "currentDate": "2026-11-25",
           "expenseRatio": 0.29,
           "aum": 271203200,
-          "dividendYield": 50.92,
+          "dividendYield": 49.66,
           "returns": {
             "1W": 5.74,
             "1M": -5.91,
@@ -3502,7 +3502,7 @@
           "volatility": 21.6,
           "maxDrawdown": -25.96,
           "volume": 1271000,
-          "lastUpdate": "2026-11-26T04:35:54.261357"
+          "lastUpdate": "2026-11-27T04:40:00.525702"
         },
         {
           "ticker": "YMAX",
@@ -3514,7 +3514,7 @@
           "currentDate": "2026-11-25",
           "expenseRatio": 0.29,
           "aum": 335976320,
-          "dividendYield": 64.4,
+          "dividendYield": 62.78,
           "returns": {
             "1W": 2.08,
             "1M": -9.42,
@@ -3537,7 +3537,7 @@
           "volatility": 23.88,
           "maxDrawdown": -26.14,
           "volume": 1788000,
-          "lastUpdate": "2026-11-26T04:35:55.006245"
+          "lastUpdate": "2026-11-27T04:40:01.381610"
         }
       ]
     },
@@ -3581,7 +3581,7 @@
           "volatility": 21.96,
           "maxDrawdown": -35.61,
           "volume": 10580500,
-          "lastUpdate": "2026-11-26T04:35:55.927687"
+          "lastUpdate": "2026-11-27T04:40:02.376533"
         },
         {
           "ticker": "VTV",
@@ -3619,7 +3619,7 @@
           "volatility": 16.66,
           "maxDrawdown": -36.78,
           "volume": 2937400,
-          "lastUpdate": "2026-11-26T04:35:56.807707"
+          "lastUpdate": "2026-11-27T04:40:03.339559"
         },
         {
           "ticker": "IWF",
@@ -3657,7 +3657,7 @@
           "volatility": 21.64,
           "maxDrawdown": -32.72,
           "volume": 11182100,
-          "lastUpdate": "2026-11-26T04:35:57.729877"
+          "lastUpdate": "2026-11-27T04:40:04.373041"
         },
         {
           "ticker": "IWD",
@@ -3695,7 +3695,7 @@
           "volatility": 17.28,
           "maxDrawdown": -38.51,
           "volume": 2301100,
-          "lastUpdate": "2026-11-26T04:35:58.670054"
+          "lastUpdate": "2026-11-27T04:40:05.361595"
         },
         {
           "ticker": "SCHG",
@@ -3732,8 +3732,8 @@
           },
           "volatility": 21.96,
           "maxDrawdown": -34.59,
-          "volume": 16605600,
-          "lastUpdate": "2026-11-26T04:35:59.549185"
+          "volume": 16616700,
+          "lastUpdate": "2026-11-27T04:40:06.390996"
         },
         {
           "ticker": "SCHV",
@@ -3771,7 +3771,7 @@
           "volatility": 17.0,
           "maxDrawdown": -37.08,
           "volume": 4549300,
-          "lastUpdate": "2026-11-26T04:36:00.511416"
+          "lastUpdate": "2026-11-27T04:40:07.335497"
         },
         {
           "ticker": "QUAL",
@@ -3809,7 +3809,7 @@
           "volatility": 18.22,
           "maxDrawdown": -34.06,
           "volume": 4913000,
-          "lastUpdate": "2026-11-26T04:36:01.460120"
+          "lastUpdate": "2026-11-27T04:40:08.272574"
         },
         {
           "ticker": "USMV",
@@ -3847,7 +3847,7 @@
           "volatility": 14.55,
           "maxDrawdown": -33.1,
           "volume": 2108200,
-          "lastUpdate": "2026-11-26T04:36:02.296605"
+          "lastUpdate": "2026-11-27T04:40:09.177817"
         },
         {
           "ticker": "MGK",
@@ -3885,7 +3885,7 @@
           "volatility": 22.45,
           "maxDrawdown": -36.01,
           "volume": 2260400,
-          "lastUpdate": "2026-11-26T04:36:03.171094"
+          "lastUpdate": "2026-11-27T04:40:10.099087"
         },
         {
           "ticker": "MGV",
@@ -3923,7 +3923,7 @@
           "volatility": 16.35,
           "maxDrawdown": -35.41,
           "volume": 323600,
-          "lastUpdate": "2026-11-26T04:36:04.009193"
+          "lastUpdate": "2026-11-27T04:40:10.986043"
         },
         {
           "ticker": "AVUV",
@@ -3961,7 +3961,7 @@
           "volatility": 27.56,
           "maxDrawdown": -49.42,
           "volume": 1241300,
-          "lastUpdate": "2026-11-26T04:36:04.773809"
+          "lastUpdate": "2026-11-27T04:40:11.840099"
         },
         {
           "ticker": "DFAC",
@@ -3999,7 +3999,7 @@
           "volatility": 16.95,
           "maxDrawdown": -23.11,
           "volume": 2836100,
-          "lastUpdate": "2026-11-26T04:36:05.483808"
+          "lastUpdate": "2026-11-27T04:40:12.650558"
         }
       ]
     },
@@ -4043,7 +4043,7 @@
           "volatility": 17.18,
           "maxDrawdown": -35.97,
           "volume": 7647600,
-          "lastUpdate": "2026-11-26T04:36:06.301834"
+          "lastUpdate": "2026-11-27T04:40:13.683920"
         },
         {
           "ticker": "VEA",
@@ -4081,7 +4081,7 @@
           "volatility": 17.38,
           "maxDrawdown": -35.74,
           "volume": 18190000,
-          "lastUpdate": "2026-11-26T04:36:07.144224"
+          "lastUpdate": "2026-11-27T04:40:14.599253"
         },
         {
           "ticker": "VWO",
@@ -4119,7 +4119,7 @@
           "volatility": 19.26,
           "maxDrawdown": -36.39,
           "volume": 15702000,
-          "lastUpdate": "2026-11-26T04:36:08.033764"
+          "lastUpdate": "2026-11-27T04:40:15.607369"
         },
         {
           "ticker": "IEFA",
@@ -4157,7 +4157,7 @@
           "volatility": 17.15,
           "maxDrawdown": -34.79,
           "volume": 13714800,
-          "lastUpdate": "2026-11-26T04:36:08.823368"
+          "lastUpdate": "2026-11-27T04:40:16.490340"
         },
         {
           "ticker": "IEMG",
@@ -4195,7 +4195,7 @@
           "volatility": 20.66,
           "maxDrawdown": -38.71,
           "volume": 25137200,
-          "lastUpdate": "2026-11-26T04:36:09.593891"
+          "lastUpdate": "2026-11-27T04:40:17.468552"
         },
         {
           "ticker": "EFA",
@@ -4233,7 +4233,7 @@
           "volatility": 17.12,
           "maxDrawdown": -34.19,
           "volume": 17614300,
-          "lastUpdate": "2026-11-26T04:36:10.493219"
+          "lastUpdate": "2026-11-27T04:40:18.405127"
         },
         {
           "ticker": "EEM",
@@ -4270,8 +4270,8 @@
           },
           "volatility": 21.14,
           "maxDrawdown": -39.82,
-          "volume": 39861000,
-          "lastUpdate": "2026-11-26T04:36:11.362525"
+          "volume": 39872900,
+          "lastUpdate": "2026-11-27T04:40:19.327415"
         },
         {
           "ticker": "MCHI",
@@ -4309,7 +4309,7 @@
           "volatility": 27.32,
           "maxDrawdown": -62.84,
           "volume": 4470900,
-          "lastUpdate": "2026-11-26T04:36:12.162324"
+          "lastUpdate": "2026-11-27T04:40:20.212975"
         },
         {
           "ticker": "EWJ",
@@ -4347,7 +4347,7 @@
           "volatility": 17.78,
           "maxDrawdown": -33.14,
           "volume": 6102700,
-          "lastUpdate": "2026-11-26T04:36:13.033524"
+          "lastUpdate": "2026-11-27T04:40:21.283639"
         },
         {
           "ticker": "KWEB",
@@ -4384,8 +4384,8 @@
           },
           "volatility": 40.11,
           "maxDrawdown": -80.92,
-          "volume": 30491500,
-          "lastUpdate": "2026-11-26T04:36:13.824574"
+          "volume": 30566600,
+          "lastUpdate": "2026-11-27T04:40:22.207253"
         },
         {
           "ticker": "VGK",
@@ -4423,7 +4423,7 @@
           "volatility": 18.55,
           "maxDrawdown": -37.24,
           "volume": 3951700,
-          "lastUpdate": "2026-11-26T04:36:14.699860"
+          "lastUpdate": "2026-11-27T04:40:23.178259"
         },
         {
           "ticker": "EWZ",
@@ -4460,8 +4460,8 @@
           },
           "volatility": 34.5,
           "maxDrawdown": -56.99,
-          "volume": 43665400,
-          "lastUpdate": "2026-11-26T04:36:15.593287"
+          "volume": 46050700,
+          "lastUpdate": "2026-11-27T04:40:24.098589"
         },
         {
           "ticker": "EWY",
@@ -4498,8 +4498,8 @@
           },
           "volatility": 30.95,
           "maxDrawdown": -49.73,
-          "volume": 16474700,
-          "lastUpdate": "2026-11-26T04:36:16.451766"
+          "volume": 16735200,
+          "lastUpdate": "2026-11-27T04:40:25.057990"
         },
         {
           "ticker": "EWT",
@@ -4536,8 +4536,8 @@
           },
           "volatility": 24.06,
           "maxDrawdown": -38.88,
-          "volume": 16291000,
-          "lastUpdate": "2026-11-26T04:36:17.321527"
+          "volume": 16395200,
+          "lastUpdate": "2026-11-27T04:40:26.028708"
         },
         {
           "ticker": "EWG",
@@ -4575,7 +4575,7 @@
           "volatility": 20.92,
           "maxDrawdown": -46.8,
           "volume": 1235000,
-          "lastUpdate": "2026-11-26T04:36:18.207105"
+          "lastUpdate": "2026-11-27T04:40:27.014001"
         },
         {
           "ticker": "EWU",
@@ -4613,7 +4613,7 @@
           "volatility": 18.28,
           "maxDrawdown": -43.33,
           "volume": 1005800,
-          "lastUpdate": "2026-11-26T04:36:19.128846"
+          "lastUpdate": "2026-11-27T04:40:27.962161"
         },
         {
           "ticker": "EWC",
@@ -4651,7 +4651,7 @@
           "volatility": 18.74,
           "maxDrawdown": -42.66,
           "volume": 2391300,
-          "lastUpdate": "2026-11-26T04:36:20.178524"
+          "lastUpdate": "2026-11-27T04:40:28.965567"
         },
         {
           "ticker": "EWA",
@@ -4689,7 +4689,7 @@
           "volatility": 22.51,
           "maxDrawdown": -45.54,
           "volume": 4008100,
-          "lastUpdate": "2026-11-26T04:36:21.116510"
+          "lastUpdate": "2026-11-27T04:40:29.908398"
         },
         {
           "ticker": "INDA",
@@ -4726,8 +4726,8 @@
           },
           "volatility": 20.94,
           "maxDrawdown": -45.07,
-          "volume": 10310800,
-          "lastUpdate": "2026-11-26T04:36:21.922643"
+          "volume": 11826900,
+          "lastUpdate": "2026-11-27T04:40:30.868406"
         },
         {
           "ticker": "EWH",
@@ -4765,7 +4765,7 @@
           "volatility": 19.62,
           "maxDrawdown": -42.71,
           "volume": 4151000,
-          "lastUpdate": "2026-11-26T04:36:22.772107"
+          "lastUpdate": "2026-11-27T04:40:31.826458"
         },
         {
           "ticker": "VPL",
@@ -4803,7 +4803,7 @@
           "volatility": 18.18,
           "maxDrawdown": -33.89,
           "volume": 327600,
-          "lastUpdate": "2026-11-26T04:36:23.781007"
+          "lastUpdate": "2026-11-27T04:40:32.779706"
         },
         {
           "ticker": "EWW",
@@ -4841,7 +4841,7 @@
           "volatility": 24.81,
           "maxDrawdown": -53.62,
           "volume": 1235900,
-          "lastUpdate": "2026-11-26T04:36:24.710483"
+          "lastUpdate": "2026-11-27T04:40:33.802823"
         }
       ]
     },
@@ -4884,8 +4884,8 @@
           },
           "volatility": 16.68,
           "maxDrawdown": -34.89,
-          "volume": 17008300,
-          "lastUpdate": "2026-11-26T04:36:25.554678"
+          "volume": 17062100,
+          "lastUpdate": "2026-11-27T04:40:34.676490"
         },
         {
           "ticker": "IAU",
@@ -4922,8 +4922,8 @@
           },
           "volatility": 16.62,
           "maxDrawdown": -34.79,
-          "volume": 15354000,
-          "lastUpdate": "2026-11-26T04:36:26.331879"
+          "volume": 15374400,
+          "lastUpdate": "2026-11-27T04:40:35.555966"
         },
         {
           "ticker": "GLDM",
@@ -4960,8 +4960,8 @@
           },
           "volatility": 17.57,
           "maxDrawdown": -34.71,
-          "volume": 10540200,
-          "lastUpdate": "2026-11-26T04:36:27.055399"
+          "volume": 10552000,
+          "lastUpdate": "2026-11-27T04:40:36.402578"
         },
         {
           "ticker": "SGOL",
@@ -4999,7 +4999,7 @@
           "volatility": 16.64,
           "maxDrawdown": -34.76,
           "volume": 9782200,
-          "lastUpdate": "2026-11-26T04:36:27.819588"
+          "lastUpdate": "2026-11-27T04:40:37.297507"
         },
         {
           "ticker": "SLV",
@@ -5036,8 +5036,8 @@
           },
           "volatility": 32.88,
           "maxDrawdown": -65.11,
-          "volume": 50868000,
-          "lastUpdate": "2026-11-26T04:36:28.580008"
+          "volume": 51065900,
+          "lastUpdate": "2026-11-27T04:40:38.126795"
         },
         {
           "ticker": "GDX",
@@ -5074,8 +5074,8 @@
           },
           "volatility": 37.61,
           "maxDrawdown": -49.79,
-          "volume": 45225400,
-          "lastUpdate": "2026-11-26T04:36:29.468919"
+          "volume": 45309700,
+          "lastUpdate": "2026-11-27T04:40:39.152167"
         },
         {
           "ticker": "CPER",
@@ -5113,7 +5113,7 @@
           "volatility": 24.3,
           "maxDrawdown": -38.42,
           "volume": 580500,
-          "lastUpdate": "2026-11-26T04:36:30.475902"
+          "lastUpdate": "2026-11-27T04:40:39.961255"
         },
         {
           "ticker": "COPX",
@@ -5151,7 +5151,7 @@
           "volatility": 36.47,
           "maxDrawdown": -65.41,
           "volume": 4251400,
-          "lastUpdate": "2026-11-26T04:36:31.302822"
+          "lastUpdate": "2026-11-27T04:40:40.828754"
         },
         {
           "ticker": "DBB",
@@ -5189,7 +5189,7 @@
           "volatility": 18.57,
           "maxDrawdown": -37.98,
           "volume": 277200,
-          "lastUpdate": "2026-11-26T04:36:32.298478"
+          "lastUpdate": "2026-11-27T04:40:41.740752"
         },
         {
           "ticker": "PICK",
@@ -5227,7 +5227,7 @@
           "volatility": 28.52,
           "maxDrawdown": -52.73,
           "volume": 992000,
-          "lastUpdate": "2026-11-26T04:36:33.124782"
+          "lastUpdate": "2026-11-27T04:40:42.641548"
         },
         {
           "ticker": "DBC",
@@ -5265,7 +5265,7 @@
           "volatility": 18.0,
           "maxDrawdown": -41.71,
           "volume": 486200,
-          "lastUpdate": "2026-11-26T04:36:33.936423"
+          "lastUpdate": "2026-11-27T04:40:43.592821"
         },
         {
           "ticker": "PDBC",
@@ -5303,7 +5303,7 @@
           "volatility": 17.97,
           "maxDrawdown": -40.73,
           "volume": 4550300,
-          "lastUpdate": "2026-11-26T04:36:34.724412"
+          "lastUpdate": "2026-11-27T04:40:44.511615"
         },
         {
           "ticker": "USO",
@@ -5341,7 +5341,7 @@
           "volatility": 39.61,
           "maxDrawdown": -86.75,
           "volume": 2153100,
-          "lastUpdate": "2026-11-26T04:36:35.536335"
+          "lastUpdate": "2026-11-27T04:40:45.342644"
         },
         {
           "ticker": "UNG",
@@ -5378,8 +5378,8 @@
           },
           "volatility": 54.77,
           "maxDrawdown": -94.28,
-          "volume": 17697300,
-          "lastUpdate": "2026-11-26T04:36:36.314357"
+          "volume": 17717000,
+          "lastUpdate": "2026-11-27T04:40:46.198544"
         },
         {
           "ticker": "REMX",
@@ -5417,7 +5417,7 @@
           "volatility": 37.91,
           "maxDrawdown": -73.34,
           "volume": 1649200,
-          "lastUpdate": "2026-11-26T04:36:37.169320"
+          "lastUpdate": "2026-11-27T04:40:47.111338"
         }
       ]
     },
@@ -5461,7 +5461,7 @@
           "volatility": 20.69,
           "maxDrawdown": -42.4,
           "volume": 4002300,
-          "lastUpdate": "2026-11-26T04:36:38.084242"
+          "lastUpdate": "2026-11-27T04:40:48.035751"
         },
         {
           "ticker": "IYR",
@@ -5499,7 +5499,7 @@
           "volatility": 20.34,
           "maxDrawdown": -42.32,
           "volume": 4918300,
-          "lastUpdate": "2026-11-26T04:36:39.010021"
+          "lastUpdate": "2026-11-27T04:40:48.992106"
         },
         {
           "ticker": "SCHH",
@@ -5537,7 +5537,7 @@
           "volatility": 20.96,
           "maxDrawdown": -44.22,
           "volume": 10236100,
-          "lastUpdate": "2026-11-26T04:36:39.908756"
+          "lastUpdate": "2026-11-27T04:40:49.894768"
         },
         {
           "ticker": "REET",
@@ -5575,7 +5575,7 @@
           "volatility": 18.8,
           "maxDrawdown": -44.59,
           "volume": 2648700,
-          "lastUpdate": "2026-11-26T04:36:40.760512"
+          "lastUpdate": "2026-11-27T04:40:50.860664"
         },
         {
           "ticker": "VNQI",
@@ -5613,7 +5613,7 @@
           "volatility": 15.89,
           "maxDrawdown": -38.35,
           "volume": 274800,
-          "lastUpdate": "2026-11-26T04:36:41.589018"
+          "lastUpdate": "2026-11-27T04:40:51.752804"
         },
         {
           "ticker": "USRT",
@@ -5651,7 +5651,7 @@
           "volatility": 21.27,
           "maxDrawdown": -44.38,
           "volume": 2192200,
-          "lastUpdate": "2026-11-26T04:36:42.448690"
+          "lastUpdate": "2026-11-27T04:40:52.718698"
         }
       ]
     },
@@ -5695,7 +5695,7 @@
           "volatility": 38.34,
           "maxDrawdown": -80.01,
           "volume": 83900,
-          "lastUpdate": "2026-11-26T04:36:43.251675"
+          "lastUpdate": "2026-11-27T04:40:53.565503"
         },
         {
           "ticker": "ARKX",
@@ -5733,7 +5733,7 @@
           "volatility": 28.29,
           "maxDrawdown": -43.61,
           "volume": 418800,
-          "lastUpdate": "2026-11-26T04:36:43.985822"
+          "lastUpdate": "2026-11-27T04:40:54.414840"
         },
         {
           "ticker": "UFO",
@@ -5771,7 +5771,7 @@
           "volatility": 31.39,
           "maxDrawdown": -50.33,
           "volume": 701700,
-          "lastUpdate": "2026-11-26T04:36:44.744059"
+          "lastUpdate": "2026-11-27T04:40:55.336477"
         },
         {
           "ticker": "ROKT",
@@ -5809,7 +5809,7 @@
           "volatility": 25.68,
           "maxDrawdown": -43.16,
           "volume": 6200,
-          "lastUpdate": "2026-11-26T04:36:45.546191"
+          "lastUpdate": "2026-11-27T04:40:56.206282"
         },
         {
           "ticker": "CIBR",
@@ -5847,7 +5847,7 @@
           "volatility": 24.53,
           "maxDrawdown": -33.89,
           "volume": 1590900,
-          "lastUpdate": "2026-11-26T04:36:46.398267"
+          "lastUpdate": "2026-11-27T04:40:57.117653"
         },
         {
           "ticker": "BOTZ",
@@ -5885,7 +5885,7 @@
           "volatility": 26.29,
           "maxDrawdown": -55.54,
           "volume": 1400400,
-          "lastUpdate": "2026-11-26T04:36:47.207608"
+          "lastUpdate": "2026-11-27T04:40:58.001511"
         },
         {
           "ticker": "ICLN",
@@ -5923,7 +5923,7 @@
           "volatility": 27.69,
           "maxDrawdown": -66.75,
           "volume": 4509000,
-          "lastUpdate": "2026-11-26T04:36:48.044749"
+          "lastUpdate": "2026-11-27T04:40:58.855320"
         },
         {
           "ticker": "LIT",
@@ -5961,7 +5961,7 @@
           "volatility": 31.06,
           "maxDrawdown": -65.91,
           "volume": 279400,
-          "lastUpdate": "2026-11-26T04:36:48.933739"
+          "lastUpdate": "2026-11-27T04:40:59.735502"
         },
         {
           "ticker": "IBIT",
@@ -5995,8 +5995,8 @@
           "cagr": {},
           "volatility": 48.68,
           "maxDrawdown": -53.68,
-          "volume": 69641700,
-          "lastUpdate": "2026-11-26T04:36:49.584499"
+          "volume": 70112500,
+          "lastUpdate": "2026-11-27T04:41:00.490935"
         },
         {
           "ticker": "ARKF",
@@ -6034,7 +6034,7 @@
           "volatility": 39.51,
           "maxDrawdown": -78.63,
           "volume": 113800,
-          "lastUpdate": "2026-11-26T04:36:50.338377"
+          "lastUpdate": "2026-11-27T04:41:01.322277"
         },
         {
           "ticker": "ARKG",
@@ -6071,8 +6071,8 @@
           },
           "volatility": 42.35,
           "maxDrawdown": -83.59,
-          "volume": 2437800,
-          "lastUpdate": "2026-11-26T04:36:51.144402"
+          "volume": 2448500,
+          "lastUpdate": "2026-11-27T04:41:02.173922"
         },
         {
           "ticker": "ARKQ",
@@ -6110,7 +6110,7 @@
           "volatility": 30.88,
           "maxDrawdown": -59.89,
           "volume": 198800,
-          "lastUpdate": "2026-11-26T04:36:51.931854"
+          "lastUpdate": "2026-11-27T04:41:03.028654"
         },
         {
           "ticker": "CLOU",
@@ -6148,7 +6148,7 @@
           "volatility": 30.99,
           "maxDrawdown": -53.74,
           "volume": 92100,
-          "lastUpdate": "2026-11-26T04:36:52.646579"
+          "lastUpdate": "2026-11-27T04:41:03.983501"
         },
         {
           "ticker": "JETS",
@@ -6186,7 +6186,7 @@
           "volatility": 34.56,
           "maxDrawdown": -64.73,
           "volume": 2433200,
-          "lastUpdate": "2026-11-26T04:36:53.440881"
+          "lastUpdate": "2026-11-27T04:41:04.899504"
         },
         {
           "ticker": "DRIV",
@@ -6224,7 +6224,7 @@
           "volatility": 27.92,
           "maxDrawdown": -42.06,
           "volume": 20000,
-          "lastUpdate": "2026-11-26T04:36:54.192420"
+          "lastUpdate": "2026-11-27T04:41:05.723775"
         },
         {
           "ticker": "WCLD",
@@ -6262,7 +6262,7 @@
           "volatility": 37.46,
           "maxDrawdown": -64.9,
           "volume": 169500,
-          "lastUpdate": "2026-11-26T04:36:54.879628"
+          "lastUpdate": "2026-11-27T04:41:06.517422"
         },
         {
           "ticker": "FINX",
@@ -6300,7 +6300,7 @@
           "volatility": 29.04,
           "maxDrawdown": -63.53,
           "volume": 101400,
-          "lastUpdate": "2026-11-26T04:36:55.731592"
+          "lastUpdate": "2026-11-27T04:41:07.426501"
         },
         {
           "ticker": "FBTC",
@@ -6334,8 +6334,8 @@
           "cagr": {},
           "volatility": 48.61,
           "maxDrawdown": -53.78,
-          "volume": 6067200,
-          "lastUpdate": "2026-11-26T04:36:56.372659"
+          "volume": 6095000,
+          "lastUpdate": "2026-11-27T04:41:08.176785"
         }
       ]
     },
@@ -6378,8 +6378,8 @@
           },
           "volatility": 22.91,
           "maxDrawdown": -87.62,
-          "volume": 18900600,
-          "lastUpdate": "2026-11-26T04:36:57.294881"
+          "volume": 18978000,
+          "lastUpdate": "2026-11-27T04:41:09.161662"
         },
         {
           "ticker": "SQQQ",
@@ -6416,8 +6416,8 @@
           },
           "volatility": 68.12,
           "maxDrawdown": -99.97,
-          "volume": 91704000,
-          "lastUpdate": "2026-11-26T04:36:58.147152"
+          "volume": 92596400,
+          "lastUpdate": "2026-11-27T04:41:10.051494"
         },
         {
           "ticker": "SPXL",
@@ -6454,8 +6454,8 @@
           },
           "volatility": 54.04,
           "maxDrawdown": -76.86,
-          "volume": 5185400,
-          "lastUpdate": "2026-11-26T04:36:59.013004"
+          "volume": 5221900,
+          "lastUpdate": "2026-11-27T04:41:10.921250"
         },
         {
           "ticker": "SPXS",
@@ -6492,8 +6492,8 @@
           },
           "volatility": 54.19,
           "maxDrawdown": -99.52,
-          "volume": 28054600,
-          "lastUpdate": "2026-11-26T04:36:59.821472"
+          "volume": 28139500,
+          "lastUpdate": "2026-11-27T04:41:11.859788"
         },
         {
           "ticker": "SSO",
@@ -6530,8 +6530,8 @@
           },
           "volatility": 36.31,
           "maxDrawdown": -59.34,
-          "volume": 5261600,
-          "lastUpdate": "2026-11-26T04:37:00.745864"
+          "volume": 5276800,
+          "lastUpdate": "2026-11-27T04:41:12.818890"
         },
         {
           "ticker": "SDS",
@@ -6569,7 +6569,7 @@
           "volatility": 36.24,
           "maxDrawdown": -95.85,
           "volume": 5421000,
-          "lastUpdate": "2026-11-26T04:37:01.675262"
+          "lastUpdate": "2026-11-27T04:41:13.747228"
         },
         {
           "ticker": "SOXL",
@@ -6606,8 +6606,8 @@
           },
           "volatility": 106.76,
           "maxDrawdown": -90.46,
-          "volume": 532204700,
-          "lastUpdate": "2026-11-26T04:37:02.535985"
+          "volume": 544577400,
+          "lastUpdate": "2026-11-27T04:41:14.661996"
         },
         {
           "ticker": "SOXS",
@@ -6644,8 +6644,8 @@
           },
           "volatility": 108.45,
           "maxDrawdown": -100.0,
-          "volume": 146396600,
-          "lastUpdate": "2026-11-26T04:37:03.380202"
+          "volume": 148292700,
+          "lastUpdate": "2026-11-27T04:41:15.538172"
         },
         {
           "ticker": "UPRO",
@@ -6682,8 +6682,8 @@
           },
           "volatility": 54.37,
           "maxDrawdown": -76.82,
-          "volume": 4303700,
-          "lastUpdate": "2026-11-26T04:37:04.241830"
+          "volume": 4349500,
+          "lastUpdate": "2026-11-27T04:41:16.472165"
         },
         {
           "ticker": "SH",
@@ -6721,7 +6721,7 @@
           "volatility": 18.22,
           "maxDrawdown": -73.89,
           "volume": 10326500,
-          "lastUpdate": "2026-11-26T04:37:05.137401"
+          "lastUpdate": "2026-11-27T04:41:17.484174"
         }
       ]
     },
@@ -6732,403 +6732,403 @@
         {
           "ticker": "069500",
           "name": "KODEX 200",
-          "price": 74430.0,
-          "priceChange": 1290.0,
-          "priceChangePct": 1.76,
+          "price": 76520.0,
+          "priceChange": 3125.0,
+          "priceChangePct": 4.26,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.15,
-          "dividendYield": 1.14,
+          "dividendYield": 1.1,
           "returns": {
-            "1W": -2.34,
-            "1M": -13.33,
-            "3M": -30.8,
-            "6M": -41.08,
-            "1Y": 33.92,
-            "3Y": 134.23,
-            "5Y": 112.55
+            "1W": 0.41,
+            "1M": -13.81,
+            "3M": -29.79,
+            "6M": -41.21,
+            "1Y": 36.71,
+            "3Y": 141.1,
+            "5Y": 118.51
           },
           "priceReturns": {
-            "1W": -2.34,
-            "1M": -13.45,
-            "3M": -30.9,
-            "6M": -41.28,
-            "1Y": 32.72,
-            "3Y": 122.01,
-            "5Y": 93.27
+            "1W": 0.41,
+            "1M": -13.93,
+            "3M": -29.89,
+            "6M": -41.41,
+            "1Y": 35.49,
+            "3Y": 128.52,
+            "5Y": 98.7
           },
           "cagr": {
-            "3Y": 32.81,
-            "5Y": 16.28
+            "3Y": 34.09,
+            "5Y": 16.92
           },
-          "volatility": 27.11,
+          "volatility": 27.14,
           "maxDrawdown": -50.53,
-          "volume": 14509588,
-          "lastUpdate": "2026-11-26T04:37:07.108775"
+          "volume": 13358488,
+          "lastUpdate": "2026-11-27T04:41:19.397633"
         },
         {
           "ticker": "102110",
           "name": "TIGER 200",
-          "price": 74190.0,
-          "priceChange": 1245.0,
-          "priceChangePct": 1.71,
+          "price": 76305.0,
+          "priceChange": 3040.0,
+          "priceChangePct": 4.15,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.05,
-          "dividendYield": 2.03,
+          "dividendYield": 1.98,
           "returns": {
-            "1W": -2.42,
-            "1M": -13.33,
-            "3M": -30.78,
+            "1W": 0.36,
+            "1M": -13.84,
+            "3M": -29.72,
             "6M": -41.02,
-            "1Y": 34.37,
-            "3Y": 135.39,
-            "5Y": 114.65
+            "1Y": 37.15,
+            "3Y": 142.35,
+            "5Y": 120.77
           },
           "priceReturns": {
-            "1W": -2.42,
-            "1M": -13.98,
-            "3M": -31.3,
-            "6M": -41.55,
-            "1Y": 32.21,
-            "3Y": 121.07,
-            "5Y": 92.45
+            "1W": 0.36,
+            "1M": -14.49,
+            "3M": -30.25,
+            "6M": -41.56,
+            "1Y": 34.95,
+            "3Y": 127.61,
+            "5Y": 97.94
           },
           "cagr": {
-            "3Y": 33.02,
-            "5Y": 16.51
+            "3Y": 34.32,
+            "5Y": 17.16
           },
-          "volatility": 27.06,
+          "volatility": 27.08,
           "maxDrawdown": -50.32,
-          "volume": 4914364,
-          "lastUpdate": "2026-11-26T04:37:08.690423"
+          "volume": 5533333,
+          "lastUpdate": "2026-11-27T04:41:21.014686"
         },
         {
           "ticker": "278530",
           "name": "KODEX 200TR",
-          "price": 27005.0,
-          "priceChange": 460.0,
-          "priceChangePct": 1.73,
+          "price": 27760.0,
+          "priceChange": 1010.0,
+          "priceChangePct": 3.78,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.05,
           "dividendYield": 0,
           "returns": {
-            "1W": -2.49,
-            "1M": -13.31,
-            "3M": -30.73,
-            "6M": -41.04,
-            "1Y": 34.09,
-            "3Y": 135.03,
-            "5Y": 113.56
+            "1W": 0.23,
+            "1M": -13.8,
+            "3M": -29.77,
+            "6M": -41.09,
+            "1Y": 36.82,
+            "3Y": 142.13,
+            "5Y": 119.53
           },
           "priceReturns": {
-            "1W": -2.49,
-            "1M": -13.31,
-            "3M": -30.73,
-            "6M": -41.04,
-            "1Y": 34.09,
-            "3Y": 135.03,
-            "5Y": 113.56
+            "1W": 0.23,
+            "1M": -13.8,
+            "3M": -29.77,
+            "6M": -41.09,
+            "1Y": 36.82,
+            "3Y": 142.13,
+            "5Y": 119.53
           },
           "cagr": {
-            "3Y": 32.96,
-            "5Y": 16.39
+            "3Y": 34.28,
+            "5Y": 17.03
           },
-          "volatility": 27.96,
+          "volatility": 27.98,
           "maxDrawdown": -50.4,
-          "volume": 608861,
-          "lastUpdate": "2026-11-26T04:37:10.182149"
+          "volume": 715432,
+          "lastUpdate": "2026-11-27T04:41:22.441852"
         },
         {
           "ticker": "229200",
           "name": "KODEX 코스닥150",
-          "price": 11030.0,
-          "priceChange": 295.0,
-          "priceChangePct": 2.75,
+          "price": 11685.0,
+          "priceChange": 835.0,
+          "priceChangePct": 7.7,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.15,
-          "dividendYield": 0.25,
+          "dividendYield": 0.24,
           "returns": {
-            "1W": 4.95,
-            "1M": -8.12,
-            "3M": -22.32,
-            "6M": -44.84,
-            "1Y": -27.17,
-            "3Y": -12.79,
-            "5Y": -23.84
+            "1W": 11.18,
+            "1M": -4.69,
+            "3M": -19.41,
+            "6M": -39.97,
+            "1Y": -23.02,
+            "3Y": -7.21,
+            "5Y": -19.32
           },
           "priceReturns": {
-            "1W": 4.95,
-            "1M": -8.12,
-            "3M": -22.32,
-            "6M": -44.84,
-            "1Y": -27.27,
-            "3Y": -13.35,
-            "5Y": -25.07
+            "1W": 11.18,
+            "1M": -4.69,
+            "3M": -19.41,
+            "6M": -39.97,
+            "1Y": -23.12,
+            "3Y": -7.81,
+            "5Y": -20.62
           },
           "cagr": {
-            "3Y": -4.46,
-            "5Y": -5.3
+            "3Y": -2.46,
+            "5Y": -4.2
           },
-          "volatility": 32.87,
+          "volatility": 32.94,
           "maxDrawdown": -57.22,
-          "volume": 44957855,
-          "lastUpdate": "2026-11-26T04:37:11.729684"
+          "volume": 53171226,
+          "lastUpdate": "2026-11-27T04:41:23.922434"
         },
         {
           "ticker": "091180",
           "name": "KODEX 자동차",
-          "price": 21440.0,
-          "priceChange": -480.0,
-          "priceChangePct": -2.19,
+          "price": 21710.0,
+          "priceChange": 505.0,
+          "priceChangePct": 2.38,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.25,
-          "dividendYield": 3.81,
+          "dividendYield": 3.76,
           "returns": {
-            "1W": 2.98,
-            "1M": -5.55,
-            "3M": -24.72,
-            "6M": -44.59,
-            "1Y": -0.36,
-            "3Y": 28.92,
-            "5Y": 20.47
+            "1W": 4.27,
+            "1M": -4.67,
+            "3M": -21.66,
+            "6M": -43.74,
+            "1Y": -1.12,
+            "3Y": 29.9,
+            "5Y": 21.99
           },
           "priceReturns": {
-            "1W": 2.98,
-            "1M": -5.96,
-            "3M": -25.05,
-            "6M": -45.16,
-            "1Y": -3.03,
-            "3Y": 18.13,
-            "5Y": 5.82
+            "1W": 4.27,
+            "1M": -5.09,
+            "3M": -22.0,
+            "6M": -44.31,
+            "1Y": -3.77,
+            "3Y": 19.02,
+            "5Y": 7.16
           },
           "cagr": {
-            "3Y": 8.84,
-            "5Y": 3.8
+            "3Y": 9.11,
+            "5Y": 4.06
           },
-          "volatility": 29.81,
+          "volatility": 29.82,
           "maxDrawdown": -52.72,
-          "volume": 61142,
-          "lastUpdate": "2026-11-26T04:37:13.304068"
+          "volume": 65310,
+          "lastUpdate": "2026-11-27T04:41:25.442065"
         },
         {
           "ticker": "122630",
           "name": "KODEX 레버리지",
-          "price": 47035.0,
-          "priceChange": 1605.0,
-          "priceChangePct": 3.53,
+          "price": 49715.0,
+          "priceChange": 3830.0,
+          "priceChangePct": 8.35,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.67,
           "dividendYield": 0,
           "returns": {
-            "1W": -5.79,
-            "1M": -28.16,
-            "3M": -56.24,
-            "6M": -74.02,
-            "1Y": 15.15,
-            "3Y": 191.78,
-            "5Y": 109.42
+            "1W": -0.42,
+            "1M": -28.93,
+            "3M": -54.96,
+            "6M": -74.04,
+            "1Y": 20.07,
+            "3Y": 209.37,
+            "5Y": 121.35
           },
           "priceReturns": {
-            "1W": -5.79,
-            "1M": -28.16,
-            "3M": -56.24,
-            "6M": -74.02,
-            "1Y": 15.15,
-            "3Y": 191.78,
-            "5Y": 109.42
+            "1W": -0.42,
+            "1M": -28.93,
+            "3M": -54.96,
+            "6M": -74.04,
+            "1Y": 20.07,
+            "3Y": 209.37,
+            "5Y": 121.35
           },
           "cagr": {
-            "3Y": 42.9,
-            "5Y": 15.93
+            "3Y": 45.71,
+            "5Y": 17.22
           },
-          "volatility": 53.91,
+          "volatility": 53.95,
           "maxDrawdown": -80.99,
-          "volume": 20636861,
-          "lastUpdate": "2026-11-26T04:37:14.829440"
+          "volume": 26277406,
+          "lastUpdate": "2026-11-27T04:41:26.739203"
         },
         {
           "ticker": "252670",
           "name": "KODEX 200선물인버스2X",
-          "price": 134.0,
-          "priceChange": -4.0,
-          "priceChangePct": -2.9,
+          "price": 126.0,
+          "priceChange": -12.0,
+          "priceChangePct": -8.7,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.64,
           "dividendYield": 0,
           "returns": {
-            "1W": 1.52,
-            "1M": 19.64,
-            "3M": 74.03,
-            "6M": 39.58,
-            "1Y": -81.74,
-            "3Y": -94.81,
-            "5Y": -94.25
+            "1W": -4.55,
+            "1M": 21.15,
+            "3M": 68.0,
+            "6M": 38.46,
+            "1Y": -82.6,
+            "3Y": -95.13,
+            "5Y": -94.59
           },
           "priceReturns": {
-            "1W": 1.52,
-            "1M": 19.64,
-            "3M": 74.03,
-            "6M": 39.58,
-            "1Y": -81.74,
-            "3Y": -94.81,
-            "5Y": -94.25
+            "1W": -4.55,
+            "1M": 21.15,
+            "3M": 68.0,
+            "6M": 38.46,
+            "1Y": -82.6,
+            "3Y": -95.13,
+            "5Y": -94.59
           },
           "cagr": {
-            "3Y": -62.69,
-            "5Y": -43.51
+            "3Y": -63.47,
+            "5Y": -44.2
           },
-          "volatility": 54.3,
+          "volatility": 54.35,
           "maxDrawdown": -99.5,
-          "volume": 3375611356,
-          "lastUpdate": "2026-11-26T04:37:16.328693"
+          "volume": 2516229820,
+          "lastUpdate": "2026-11-27T04:41:28.052414"
         },
         {
           "ticker": "232080",
           "name": "TIGER 코스닥150",
-          "price": 11255.0,
-          "priceChange": 295.0,
-          "priceChangePct": 2.69,
+          "price": 11920.0,
+          "priceChange": 885.0,
+          "priceChangePct": 8.02,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.19,
-          "dividendYield": 0.36,
+          "dividendYield": 0.34,
           "returns": {
-            "1W": 4.99,
-            "1M": -8.27,
-            "3M": -22.27,
-            "6M": -44.79,
-            "1Y": -27.27,
-            "3Y": -13.31,
-            "5Y": -24.05
+            "1W": 11.19,
+            "1M": -4.56,
+            "3M": -19.38,
+            "6M": -40.1,
+            "1Y": -23.15,
+            "3Y": -7.73,
+            "5Y": -19.56
           },
           "priceReturns": {
-            "1W": 4.99,
-            "1M": -8.27,
-            "3M": -22.27,
-            "6M": -44.79,
-            "1Y": -27.41,
-            "3Y": -13.95,
-            "5Y": -24.97
+            "1W": 11.19,
+            "1M": -4.56,
+            "3M": -19.38,
+            "6M": -40.1,
+            "1Y": -23.29,
+            "3Y": -8.41,
+            "5Y": -20.53
           },
           "cagr": {
-            "3Y": -4.65,
-            "5Y": -5.35
+            "3Y": -2.65,
+            "5Y": -4.26
           },
-          "volatility": 32.78,
+          "volatility": 32.86,
           "maxDrawdown": -57.53,
-          "volume": 6869768,
-          "lastUpdate": "2026-11-26T04:37:17.841546"
+          "volume": 7619095,
+          "lastUpdate": "2026-11-27T04:41:29.560067"
         },
         {
           "ticker": "354500",
           "name": "ACE 코스닥150",
-          "price": 11150.0,
-          "priceChange": 280.0,
-          "priceChangePct": 2.58,
+          "price": 11825.0,
+          "priceChange": 860.0,
+          "priceChangePct": 7.84,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.09,
-          "dividendYield": 0.45,
+          "dividendYield": 0.42,
           "returns": {
-            "1W": 4.69,
-            "1M": -8.23,
-            "3M": -22.11,
-            "6M": -44.61,
-            "1Y": -26.56,
+            "1W": 11.03,
+            "1M": -4.64,
+            "3M": -19.34,
+            "6M": -39.7,
+            "1Y": -22.47,
             "3Y": null,
             "5Y": null
           },
           "priceReturns": {
-            "1W": 4.69,
-            "1M": -8.23,
-            "3M": -22.11,
-            "6M": -44.61,
-            "1Y": -26.74,
+            "1W": 11.03,
+            "1M": -4.64,
+            "3M": -19.34,
+            "6M": -39.7,
+            "1Y": -22.66,
             "3Y": null,
             "5Y": null
           },
           "cagr": {},
-          "volatility": 44.39,
+          "volatility": 44.62,
           "maxDrawdown": -50.85,
-          "volume": 156073,
-          "lastUpdate": "2026-11-26T04:37:19.058942"
+          "volume": 295560,
+          "lastUpdate": "2026-11-27T04:41:30.847118"
         },
         {
           "ticker": "233740",
           "name": "KODEX 코스닥150레버리지",
-          "price": 3950.0,
-          "priceChange": 205.0,
-          "priceChangePct": 5.47,
+          "price": 4405.0,
+          "priceChange": 605.0,
+          "priceChangePct": 15.92,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.64,
           "dividendYield": 0,
           "returns": {
-            "1W": 9.27,
-            "1M": -19.39,
-            "3M": -44.41,
-            "6M": -76.05,
-            "1Y": -64.53,
-            "3Y": -58.7,
-            "5Y": -74.73
+            "1W": 21.85,
+            "1M": -13.54,
+            "3M": -40.79,
+            "6M": -71.87,
+            "1Y": -60.53,
+            "3Y": -53.53,
+            "5Y": -71.82
           },
           "priceReturns": {
-            "1W": 9.27,
-            "1M": -19.39,
-            "3M": -44.41,
-            "6M": -76.05,
-            "1Y": -64.53,
-            "3Y": -58.7,
-            "5Y": -74.73
+            "1W": 21.85,
+            "1M": -13.54,
+            "3M": -40.79,
+            "6M": -71.87,
+            "1Y": -60.53,
+            "3Y": -53.53,
+            "5Y": -71.82
           },
           "cagr": {
-            "3Y": -25.53,
-            "5Y": -24.05
+            "3Y": -22.55,
+            "5Y": -22.38
           },
-          "volatility": 64.02,
+          "volatility": 64.19,
           "maxDrawdown": -87.64,
-          "volume": 122931647,
-          "lastUpdate": "2026-11-26T04:37:20.363642"
+          "volume": 145419237,
+          "lastUpdate": "2026-11-27T04:41:32.179166"
         },
         {
           "ticker": "291630",
           "name": "KIWOOM 코스닥150선물레버리지",
-          "price": 1996.0,
-          "priceChange": 103.0,
-          "priceChangePct": 5.44,
+          "price": 2230.0,
+          "priceChange": 293.0,
+          "priceChangePct": 15.13,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.64,
           "dividendYield": 0,
           "returns": {
-            "1W": 8.89,
-            "1M": -20.0,
-            "3M": -44.25,
-            "6M": -75.86,
-            "1Y": -63.97,
+            "1W": 21.66,
+            "1M": -14.23,
+            "3M": -40.37,
+            "6M": -71.61,
+            "1Y": -59.89,
             "3Y": null,
             "5Y": null
           },
           "priceReturns": {
-            "1W": 8.89,
-            "1M": -20.0,
-            "3M": -44.25,
-            "6M": -75.86,
-            "1Y": -63.97,
+            "1W": 21.66,
+            "1M": -14.23,
+            "3M": -40.37,
+            "6M": -71.61,
+            "1Y": -59.89,
             "3Y": null,
             "5Y": null
           },
           "cagr": {},
-          "volatility": 87.24,
+          "volatility": 87.66,
           "maxDrawdown": -83.07,
-          "volume": 125711,
-          "lastUpdate": "2026-11-26T04:37:21.797738"
+          "volume": 120370,
+          "lastUpdate": "2026-11-27T04:41:33.577833"
         }
       ]
     },
@@ -7139,112 +7139,112 @@
         {
           "ticker": "091160",
           "name": "KODEX 반도체",
-          "price": 82640.0,
-          "priceChange": 2205.0,
-          "priceChangePct": 2.74,
+          "price": 86410.0,
+          "priceChange": 5210.0,
+          "priceChangePct": 6.42,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.45,
-          "dividendYield": 0.14,
+          "dividendYield": 0.13,
           "returns": {
-            "1W": -2.32,
-            "1M": -19.84,
-            "3M": -33.73,
-            "6M": -49.19,
-            "1Y": 51.04,
-            "3Y": 149.26,
-            "5Y": 138.39
+            "1W": 2.14,
+            "1M": -20.13,
+            "3M": -32.07,
+            "6M": -47.17,
+            "1Y": 55.24,
+            "3Y": 156.86,
+            "5Y": 149.27
           },
           "priceReturns": {
-            "1W": -2.32,
-            "1M": -19.84,
-            "3M": -33.73,
-            "6M": -49.19,
-            "1Y": 50.9,
-            "3Y": 145.19,
-            "5Y": 130.87
+            "1W": 2.14,
+            "1M": -20.13,
+            "3M": -32.07,
+            "6M": -47.17,
+            "1Y": 55.09,
+            "3Y": 152.66,
+            "5Y": 141.4
           },
           "cagr": {
-            "3Y": 35.59,
-            "5Y": 18.98
+            "3Y": 36.95,
+            "5Y": 20.04
           },
-          "volatility": 38.57,
+          "volatility": 38.61,
           "maxDrawdown": -57.29,
-          "volume": 961777,
-          "lastUpdate": "2026-11-26T04:37:23.355635"
+          "volume": 1203898,
+          "lastUpdate": "2026-11-27T04:41:34.932682"
         },
         {
           "ticker": "381180",
           "name": "TIGER 미국필라델피아반도체나스닥",
-          "price": 31210.0,
-          "priceChange": 1185.0,
-          "priceChangePct": 3.95,
+          "price": 31895.0,
+          "priceChange": 1010.0,
+          "priceChangePct": 3.27,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.49,
-          "dividendYield": 0.57,
+          "dividendYield": 0.56,
           "returns": {
-            "1W": -2.39,
-            "1M": -15.33,
-            "3M": -25.07,
-            "6M": -36.38,
-            "1Y": 20.58,
-            "3Y": 146.71,
-            "5Y": 161.73
+            "1W": -0.25,
+            "1M": -15.67,
+            "3M": -24.97,
+            "6M": -36.99,
+            "1Y": 20.56,
+            "3Y": 152.61,
+            "5Y": 167.48
           },
           "priceReturns": {
-            "1W": -2.39,
-            "1M": -15.43,
-            "3M": -25.16,
-            "6M": -36.53,
-            "1Y": 20.02,
-            "3Y": 140.73,
-            "5Y": 151.49
+            "1W": -0.25,
+            "1M": -15.77,
+            "3M": -25.06,
+            "6M": -37.13,
+            "1Y": 20.0,
+            "3Y": 146.48,
+            "5Y": 157.01
           },
           "cagr": {
-            "3Y": 35.12,
-            "5Y": 21.22
+            "3Y": 36.19,
+            "5Y": 21.75
           },
           "volatility": 36.11,
           "maxDrawdown": -47.95,
-          "volume": 1236104,
-          "lastUpdate": "2026-11-26T04:37:24.812476"
+          "volume": 965273,
+          "lastUpdate": "2026-11-27T04:41:36.376830"
         },
         {
           "ticker": "445090",
           "name": "에이직랜드",
-          "price": 12770.0,
-          "priceChange": -1040.0,
-          "priceChangePct": -7.53,
+          "price": 12880.0,
+          "priceChange": 110.0,
+          "priceChangePct": 0.86,
           "currency": "KRW",
-          "currentDate": "2026-11-25",
+          "currentDate": "2026-11-26",
           "expenseRatio": 0.45,
           "dividendYield": 0,
           "returns": {
-            "1W": -8.13,
-            "1M": -29.64,
-            "3M": -40.33,
-            "6M": -56.19,
-            "1Y": -54.39,
-            "3Y": -72.0,
+            "1W": -7.34,
+            "1M": -25.98,
+            "3M": -39.53,
+            "6M": -58.45,
+            "1Y": -54.65,
+            "3Y": -71.75,
             "5Y": null
           },
           "priceReturns": {
-            "1W": -8.13,
-            "1M": -29.64,
-            "3M": -40.33,
-            "6M": -56.19,
-            "1Y": -54.39,
-            "3Y": -72.0,
+            "1W": -7.34,
+            "1M": -25.98,
+            "3M": -39.53,
+            "6M": -58.45,
+            "1Y": -54.65,
+            "3Y": -71.75,
             "5Y": null
           },
           "cagr": {
-            "3Y": -34.58
+            "3Y": -34.39
           },
-          "volatility": 88.63,
+          "volatility": 88.57,
           "maxDrawdown": -83.24,
-          "volume": 18481,
-          "lastUpdate": "2026-11-26T04:37:27.183664"
+          "volume": 12795,
+          "lastUpdate": "2026-11-27T04:41:38.760549"
         }
       ]
     },
@@ -7255,113 +7255,113 @@
         {
           "ticker": "305540",
           "name": "TIGER 2차전지테마",
-          "price": 14645.0,
-          "priceChange": 175.0,
-          "priceChangePct": 1.21,
+          "price": 15255.0,
+          "priceChange": 830.0,
+          "priceChangePct": 5.75,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.4,
-          "dividendYield": 0.38,
+          "dividendYield": 0.36,
           "returns": {
-            "1W": 2.45,
-            "1M": -13.45,
-            "3M": -18.73,
-            "6M": -40.0,
-            "1Y": -23.05,
-            "3Y": -43.54,
-            "5Y": -39.44
+            "1W": 6.72,
+            "1M": -12.18,
+            "3M": -19.75,
+            "6M": -34.5,
+            "1Y": -19.57,
+            "3Y": -40.59,
+            "5Y": -36.92
           },
           "priceReturns": {
-            "1W": 2.45,
-            "1M": -13.45,
-            "3M": -18.73,
-            "6M": -40.0,
-            "1Y": -23.2,
-            "3Y": -43.81,
-            "5Y": -39.91
+            "1W": 6.72,
+            "1M": -12.18,
+            "3M": -19.75,
+            "6M": -34.5,
+            "1Y": -19.73,
+            "3Y": -40.87,
+            "5Y": -37.4
           },
           "cagr": {
-            "3Y": -17.35,
-            "5Y": -9.54
+            "3Y": -15.93,
+            "5Y": -8.8
           },
-          "volatility": 41.53,
+          "volatility": 41.57,
           "maxDrawdown": -71.74,
-          "volume": 164692,
-          "lastUpdate": "2026-11-26T04:37:28.770914"
+          "volume": 331302,
+          "lastUpdate": "2026-11-27T04:41:40.233803"
         },
         {
           "ticker": "371460",
           "name": "TIGER 차이나전기차SOLACTIVE",
-          "price": 7610.0,
-          "priceChange": -90.0,
-          "priceChangePct": -1.17,
+          "price": 7615.0,
+          "priceChange": 110.0,
+          "priceChangePct": 1.47,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.49,
           "dividendYield": 1.84,
           "returns": {
-            "1W": -3.85,
-            "1M": -8.92,
-            "3M": -27.49,
-            "6M": -45.03,
-            "1Y": -37.94,
-            "3Y": -4.29,
-            "5Y": -61.72
+            "1W": -3.79,
+            "1M": -7.13,
+            "3M": -26.25,
+            "6M": -45.02,
+            "1Y": -37.75,
+            "3Y": -2.78,
+            "5Y": -61.69
           },
           "priceReturns": {
-            "1W": -3.85,
-            "1M": -8.92,
-            "3M": -27.49,
-            "6M": -45.03,
-            "1Y": -38.63,
-            "3Y": -5.35,
-            "5Y": -62.14
+            "1W": -3.79,
+            "1M": -7.13,
+            "3M": -26.25,
+            "6M": -45.02,
+            "1Y": -38.44,
+            "3Y": -3.85,
+            "5Y": -62.11
           },
           "cagr": {
-            "3Y": -1.45,
-            "5Y": -17.47
+            "3Y": -0.93,
+            "5Y": -17.46
           },
-          "volatility": 31.9,
+          "volatility": 31.91,
           "maxDrawdown": -69.3,
-          "volume": 147411,
-          "lastUpdate": "2026-11-26T04:37:30.212818"
+          "volume": 100335,
+          "lastUpdate": "2026-11-27T04:41:41.671619"
         },
         {
           "ticker": "364980",
           "name": "TIGER 2차전지TOP10",
-          "price": 8110.0,
-          "priceChange": 65.0,
-          "priceChangePct": 0.81,
+          "price": 8445.0,
+          "priceChange": 465.0,
+          "priceChangePct": 5.83,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.4,
-          "dividendYield": 0.31,
+          "dividendYield": 0.3,
           "returns": {
-            "1W": 2.53,
-            "1M": -12.53,
-            "3M": -18.61,
-            "6M": -36.83,
-            "1Y": -16.78,
-            "3Y": -44.65,
-            "5Y": -52.55
+            "1W": 6.76,
+            "1M": -11.67,
+            "3M": -20.69,
+            "6M": -31.89,
+            "1Y": -13.08,
+            "3Y": -41.27,
+            "5Y": -50.59
           },
           "priceReturns": {
-            "1W": 2.53,
-            "1M": -12.75,
-            "3M": -18.82,
-            "6M": -36.99,
-            "1Y": -16.99,
-            "3Y": -45.17,
-            "5Y": -53.3
+            "1W": 6.76,
+            "1M": -11.89,
+            "3M": -20.89,
+            "6M": -32.06,
+            "1Y": -13.3,
+            "3Y": -41.82,
+            "5Y": -51.37
           },
           "cagr": {
-            "3Y": -17.9,
-            "5Y": -13.85
+            "3Y": -16.26,
+            "5Y": -13.15
           },
-          "volatility": 43.6,
+          "volatility": 43.65,
           "maxDrawdown": -73.56,
-          "volume": 1884759,
-          "lastUpdate": "2026-11-26T04:37:31.732293"
+          "volume": 1759198,
+          "lastUpdate": "2026-11-27T04:41:43.033928"
         }
       ]
     },
@@ -7372,223 +7372,223 @@
         {
           "ticker": "308620",
           "name": "KODEX 미국10년국채선물",
-          "price": 11180.0,
-          "priceChange": -10.0,
-          "priceChangePct": -0.09,
+          "price": 11145.0,
+          "priceChange": -20.0,
+          "priceChangePct": -0.18,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.3,
-          "dividendYield": 1.43,
+          "dividendYield": 1.44,
           "returns": {
-            "1W": 1.13,
-            "1M": 2.29,
-            "3M": -3.87,
-            "6M": -11.41,
-            "1Y": -11.03,
-            "3Y": 5.55,
-            "5Y": -4.34
+            "1W": 0.81,
+            "1M": 2.15,
+            "3M": -3.84,
+            "6M": -11.72,
+            "1Y": -11.31,
+            "3Y": 5.47,
+            "5Y": -4.64
           },
           "priceReturns": {
-            "1W": 1.13,
-            "1M": 2.29,
-            "3M": -3.87,
-            "6M": -11.41,
-            "1Y": -12.18,
-            "3Y": 4.19,
-            "5Y": -5.57
+            "1W": 0.81,
+            "1M": 2.15,
+            "3M": -3.84,
+            "6M": -11.72,
+            "1Y": -12.45,
+            "3Y": 4.11,
+            "5Y": -5.87
           },
           "cagr": {
-            "3Y": 1.82,
-            "5Y": -0.88
+            "3Y": 1.79,
+            "5Y": -0.95
           },
           "volatility": 9.84,
           "maxDrawdown": -18.36,
-          "volume": 10966,
-          "lastUpdate": "2026-11-26T04:37:33.022662"
+          "volume": 11502,
+          "lastUpdate": "2026-11-27T04:41:44.502063"
         },
         {
           "ticker": "114820",
           "name": "TIGER 국채3년",
-          "price": 106940.0,
-          "priceChange": -85.0,
-          "priceChangePct": -0.08,
+          "price": 103915.0,
+          "priceChange": -3065.0,
+          "priceChangePct": -2.87,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.15,
-          "dividendYield": 0.52,
+          "dividendYield": 0.53,
           "returns": {
-            "1W": 0.07,
-            "1M": 0.83,
-            "3M": 1.61,
-            "6M": 2.23,
-            "1Y": 1.75,
-            "3Y": 8.68,
-            "5Y": 10.02
+            "1W": -2.76,
+            "1M": -2.13,
+            "3M": -1.34,
+            "6M": -0.5,
+            "1Y": -0.75,
+            "3Y": 5.55,
+            "5Y": 6.91
           },
           "priceReturns": {
-            "1W": 0.07,
-            "1M": 0.83,
-            "3M": 1.61,
-            "6M": 2.23,
-            "1Y": 1.22,
-            "3Y": 0.82,
-            "5Y": -2.37
+            "1W": -2.76,
+            "1M": -2.13,
+            "3M": -1.34,
+            "6M": -0.5,
+            "1Y": -0.75,
+            "3Y": -2.08,
+            "5Y": -5.14
           },
           "cagr": {
-            "3Y": 2.81,
-            "5Y": 1.93
+            "3Y": 1.82,
+            "5Y": 1.34
           },
-          "volatility": 2.06,
+          "volatility": 2.25,
           "maxDrawdown": -5.85,
-          "volume": 6844,
-          "lastUpdate": "2026-11-26T04:37:34.614607"
+          "volume": 1900,
+          "lastUpdate": "2026-11-27T04:41:46.059192"
         },
         {
           "ticker": "157450",
           "name": "TIGER 단기통안채",
-          "price": 113295.0,
-          "priceChange": 25.0,
-          "priceChangePct": 0.02,
+          "price": 110670.0,
+          "priceChange": -2635.0,
+          "priceChangePct": -2.33,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.05,
-          "dividendYield": 1.0,
+          "dividendYield": 1.02,
           "returns": {
-            "1W": 0.02,
-            "1M": 0.23,
-            "3M": 0.72,
-            "6M": 1.35,
-            "1Y": 2.52,
-            "3Y": 8.78,
-            "5Y": 13.98
+            "1W": -2.3,
+            "1M": -2.08,
+            "3M": -1.64,
+            "6M": -1.01,
+            "1Y": 0.12,
+            "3Y": 6.25,
+            "5Y": 11.33
           },
           "priceReturns": {
-            "1W": 0.02,
-            "1M": 0.23,
-            "3M": 0.72,
-            "6M": 1.35,
-            "1Y": 1.48,
-            "3Y": 7.67,
-            "5Y": 12.82
+            "1W": -2.3,
+            "1M": -2.08,
+            "3M": -1.64,
+            "6M": -1.01,
+            "1Y": 0.12,
+            "3Y": 5.17,
+            "5Y": 10.21
           },
           "cagr": {
-            "3Y": 2.84,
-            "5Y": 2.65
+            "3Y": 2.04,
+            "5Y": 2.17
           },
-          "volatility": 1.65,
+          "volatility": 1.81,
           "maxDrawdown": -3.5,
-          "volume": 4773,
-          "lastUpdate": "2026-11-26T04:37:35.982527"
+          "volume": 21128,
+          "lastUpdate": "2026-11-27T04:41:47.638439"
         },
         {
           "ticker": "357870",
           "name": "TIGER CD금리투자KIS(합성)",
-          "price": 58450.0,
-          "priceChange": 15.0,
-          "priceChangePct": 0.03,
+          "price": 58245.0,
+          "priceChange": -200.0,
+          "priceChangePct": -0.34,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.05,
           "dividendYield": 0.11,
           "returns": {
-            "1W": 0.05,
-            "1M": 0.32,
-            "3M": 0.85,
-            "6M": 1.59,
-            "1Y": 3.0,
-            "3Y": 10.14,
+            "1W": -0.3,
+            "1M": -0.05,
+            "3M": 0.47,
+            "6M": 1.23,
+            "1Y": 2.62,
+            "3Y": 9.75,
             "5Y": null
           },
           "priceReturns": {
-            "1W": 0.05,
-            "1M": 0.32,
-            "3M": 0.85,
-            "6M": 1.59,
-            "1Y": 2.88,
-            "3Y": 10.01,
+            "1W": -0.3,
+            "1M": -0.05,
+            "3M": 0.47,
+            "6M": 1.23,
+            "1Y": 2.62,
+            "3Y": 9.63,
             "5Y": null
           },
           "cagr": {
-            "3Y": 3.27
+            "3Y": 3.15
           },
-          "volatility": 1.67,
-          "maxDrawdown": -0.01,
-          "volume": 65860,
-          "lastUpdate": "2026-11-26T04:37:37.227775"
+          "volatility": 1.69,
+          "maxDrawdown": -0.34,
+          "volume": 55582,
+          "lastUpdate": "2026-11-27T04:41:49.007669"
         },
         {
           "ticker": "385560",
           "name": "RISE KIS국고채30년Enhanced",
-          "price": 58480.0,
-          "priceChange": -245.0,
-          "priceChangePct": -0.42,
+          "price": 59160.0,
+          "priceChange": 230.0,
+          "priceChangePct": 0.39,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.3,
-          "dividendYield": 4.15,
+          "dividendYield": 4.11,
           "returns": {
-            "1W": 0.84,
-            "1M": 5.26,
-            "3M": 15.77,
-            "6M": 4.77,
-            "1Y": -15.66,
-            "3Y": -1.57,
-            "5Y": -29.67
+            "1W": 2.01,
+            "1M": 6.04,
+            "3M": 15.34,
+            "6M": 5.46,
+            "1Y": -13.22,
+            "3Y": -0.16,
+            "5Y": -28.86
           },
           "priceReturns": {
-            "1W": 0.84,
-            "1M": 5.26,
-            "3M": 13.17,
-            "6M": 2.42,
-            "1Y": -19.13,
-            "3Y": -11.63,
-            "5Y": -41.66
+            "1W": 2.01,
+            "1M": 6.04,
+            "3M": 12.75,
+            "6M": 3.09,
+            "1Y": -16.79,
+            "3Y": -10.36,
+            "5Y": -40.98
           },
           "cagr": {
-            "3Y": -0.53,
-            "5Y": -6.8
+            "3Y": -0.05,
+            "5Y": -6.58
           },
           "volatility": 16.85,
           "maxDrawdown": -46.31,
-          "volume": 36558,
-          "lastUpdate": "2026-11-26T04:37:38.828724"
+          "volume": 49521,
+          "lastUpdate": "2026-11-27T04:41:50.473288"
         },
         {
           "ticker": "148070",
           "name": "KIWOOM 국고채10년",
-          "price": 109945.0,
-          "priceChange": -400.0,
-          "priceChangePct": -0.36,
+          "price": 109830.0,
+          "priceChange": -285.0,
+          "priceChangePct": -0.26,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.15,
-          "dividendYield": 3.4,
+          "dividendYield": 3.41,
           "returns": {
-            "1W": 0.42,
-            "1M": 2.35,
-            "3M": 4.86,
-            "6M": 4.32,
-            "1Y": -0.14,
-            "3Y": 9.73,
-            "5Y": 2.83
+            "1W": 0.32,
+            "1M": 1.91,
+            "3M": 4.42,
+            "6M": 4.33,
+            "1Y": 0.51,
+            "3Y": 9.45,
+            "5Y": 2.72
           },
           "priceReturns": {
-            "1W": 0.42,
-            "1M": 2.35,
-            "3M": 4.86,
-            "6M": 4.32,
-            "1Y": -3.45,
-            "3Y": -0.65,
-            "5Y": -7.91
+            "1W": 0.32,
+            "1M": 1.91,
+            "3M": 4.42,
+            "6M": 4.33,
+            "1Y": -2.82,
+            "3Y": -0.9,
+            "5Y": -8.01
           },
           "cagr": {
-            "3Y": 3.14,
-            "5Y": 0.56
+            "3Y": 3.06,
+            "5Y": 0.54
           },
           "volatility": 5.66,
           "maxDrawdown": -20.29,
-          "volume": 10016,
-          "lastUpdate": "2026-11-26T04:37:40.194096"
+          "volume": 9613,
+          "lastUpdate": "2026-11-27T04:41:51.986614"
         }
       ]
     },
@@ -7599,76 +7599,76 @@
         {
           "ticker": "228800",
           "name": "TIGER 여행레저",
-          "price": 2625.0,
-          "priceChange": -10.0,
-          "priceChangePct": -0.38,
+          "price": 2630.0,
+          "priceChange": 25.0,
+          "priceChangePct": 0.96,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.45,
           "dividendYield": 1.71,
           "returns": {
-            "1W": -0.57,
-            "1M": 9.6,
-            "3M": -2.78,
-            "6M": -15.87,
-            "1Y": -20.97,
-            "3Y": -20.52,
-            "5Y": -39.99
+            "1W": -0.38,
+            "1M": 9.36,
+            "3M": -1.87,
+            "6M": -13.34,
+            "1Y": -20.1,
+            "3Y": -19.67,
+            "5Y": -39.88
           },
           "priceReturns": {
-            "1W": -0.57,
-            "1M": 9.6,
-            "3M": -2.78,
-            "6M": -15.87,
-            "1Y": -21.99,
-            "3Y": -24.13,
-            "5Y": -43.0
+            "1W": -0.38,
+            "1M": 9.36,
+            "3M": -1.87,
+            "6M": -13.34,
+            "1Y": -21.14,
+            "3Y": -23.32,
+            "5Y": -42.89
           },
           "cagr": {
-            "3Y": -7.37,
-            "5Y": -9.71
+            "3Y": -7.04,
+            "5Y": -9.67
           },
           "volatility": 27.71,
           "maxDrawdown": -57.3,
-          "volume": 289828,
-          "lastUpdate": "2026-11-26T04:37:41.829123"
+          "volume": 92758,
+          "lastUpdate": "2026-11-27T04:41:53.464632"
         },
         {
           "ticker": "266410",
           "name": "KODEX 필수소비재",
-          "price": 9230.0,
-          "priceChange": -50.0,
-          "priceChangePct": -0.54,
+          "price": 9075.0,
+          "priceChange": -145.0,
+          "priceChangePct": -1.57,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.45,
-          "dividendYield": 1.87,
+          "dividendYield": 1.91,
           "returns": {
-            "1W": 6.21,
-            "1M": 5.38,
-            "3M": -10.31,
-            "6M": -3.15,
-            "1Y": 12.9,
-            "3Y": 50.68,
-            "5Y": 22.4
+            "1W": 4.43,
+            "1M": 4.56,
+            "3M": -10.26,
+            "6M": -3.17,
+            "1Y": 10.14,
+            "3Y": 47.92,
+            "5Y": 20.34
           },
           "priceReturns": {
-            "1W": 6.21,
-            "1M": 4.89,
-            "3M": -10.74,
-            "6M": -4.15,
-            "1Y": 10.87,
-            "3Y": 42.11,
-            "5Y": 11.27
+            "1W": 4.43,
+            "1M": 4.07,
+            "3M": -10.68,
+            "6M": -4.17,
+            "1Y": 8.16,
+            "3Y": 39.51,
+            "5Y": 9.4
           },
           "cagr": {
-            "3Y": 14.64,
-            "5Y": 4.13
+            "3Y": 13.94,
+            "5Y": 3.77
           },
-          "volatility": 20.3,
+          "volatility": 20.31,
           "maxDrawdown": -45.54,
-          "volume": 24846,
-          "lastUpdate": "2026-11-26T04:37:44.049674"
+          "volume": 18433,
+          "lastUpdate": "2026-11-27T04:41:55.628136"
         }
       ]
     },
@@ -7679,76 +7679,76 @@
         {
           "ticker": "099140",
           "name": "KODEX 차이나H",
-          "price": 18440.0,
-          "priceChange": 385.0,
-          "priceChangePct": 2.13,
+          "price": 18430.0,
+          "priceChange": 25.0,
+          "priceChangePct": 0.14,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.69,
           "dividendYield": 3.41,
           "returns": {
-            "1W": 0.57,
-            "1M": -2.1,
-            "3M": -13.88,
-            "6M": -20.19,
-            "1Y": -23.09,
-            "3Y": 37.9,
-            "5Y": 11.02
+            "1W": 0.52,
+            "1M": -1.35,
+            "3M": -13.27,
+            "6M": -18.63,
+            "1Y": -23.27,
+            "3Y": 38.85,
+            "5Y": 10.96
           },
           "priceReturns": {
-            "1W": 0.57,
-            "1M": -3.18,
-            "3M": -14.83,
-            "6M": -22.05,
-            "1Y": -25.28,
-            "3Y": 23.47,
-            "5Y": -0.59
+            "1W": 0.52,
+            "1M": -2.44,
+            "3M": -14.22,
+            "6M": -20.53,
+            "1Y": -25.46,
+            "3Y": 24.32,
+            "5Y": -0.65
           },
           "cagr": {
-            "3Y": 11.31,
-            "5Y": 2.11
+            "3Y": 11.56,
+            "5Y": 2.1
           },
-          "volatility": 21.09,
+          "volatility": 21.08,
           "maxDrawdown": -47.96,
-          "volume": 9184,
-          "lastUpdate": "2026-11-26T04:37:45.411113"
+          "volume": 346,
+          "lastUpdate": "2026-11-27T04:41:57.101198"
         },
         {
           "ticker": "192090",
           "name": "TIGER 차이나CSI300",
-          "price": 10430.0,
-          "priceChange": 5.0,
-          "priceChangePct": 0.05,
+          "price": 10435.0,
+          "priceChange": 20.0,
+          "priceChangePct": 0.19,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.64,
           "dividendYield": 2.97,
           "returns": {
-            "1W": -0.14,
-            "1M": -3.11,
-            "3M": -16.39,
-            "6M": -27.57,
-            "1Y": -15.21,
-            "3Y": 27.13,
-            "5Y": -8.0
+            "1W": -0.1,
+            "1M": -2.43,
+            "3M": -16.32,
+            "6M": -27.21,
+            "1Y": -15.03,
+            "3Y": 28.4,
+            "5Y": -7.96
           },
           "priceReturns": {
-            "1W": -0.14,
-            "1M": -3.11,
-            "3M": -16.39,
-            "6M": -27.57,
-            "1Y": -17.26,
-            "3Y": 22.2,
-            "5Y": -13.08
+            "1W": -0.1,
+            "1M": -2.43,
+            "3M": -16.32,
+            "6M": -27.21,
+            "1Y": -17.08,
+            "3Y": 23.42,
+            "5Y": -13.04
           },
           "cagr": {
-            "3Y": 8.33,
+            "3Y": 8.69,
             "5Y": -1.65
           },
-          "volatility": 19.71,
+          "volatility": 19.7,
           "maxDrawdown": -41.43,
-          "volume": 7263,
-          "lastUpdate": "2026-11-26T04:37:46.768952"
+          "volume": 25093,
+          "lastUpdate": "2026-11-27T04:41:58.586830"
         }
       ]
     },
@@ -7759,260 +7759,260 @@
         {
           "ticker": "132030",
           "name": "KODEX 골드선물(H)",
-          "price": 19970.0,
-          "priceChange": 310.0,
-          "priceChangePct": 1.58,
+          "price": 20260.0,
+          "priceChange": 345.0,
+          "priceChangePct": 1.73,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.68,
-          "dividendYield": 0.65,
+          "dividendYield": 0.64,
           "returns": {
-            "1W": 0.78,
-            "1M": -10.77,
-            "3M": -23.13,
-            "6M": -22.11,
-            "1Y": -17.27,
-            "3Y": 58.52,
-            "5Y": 64.84
+            "1W": 2.25,
+            "1M": -9.33,
+            "3M": -21.67,
+            "6M": -20.2,
+            "1Y": -15.93,
+            "3Y": 59.44,
+            "5Y": 67.23
           },
           "priceReturns": {
-            "1W": 0.78,
-            "1M": -10.77,
-            "3M": -23.13,
-            "6M": -22.11,
-            "1Y": -17.68,
-            "3Y": 57.74,
-            "5Y": 64.02
+            "1W": 2.25,
+            "1M": -9.33,
+            "3M": -21.67,
+            "6M": -20.2,
+            "1Y": -16.35,
+            "3Y": 58.65,
+            "5Y": 66.41
           },
           "cagr": {
-            "3Y": 16.6,
-            "5Y": 10.51
+            "3Y": 16.82,
+            "5Y": 10.83
           },
-          "volatility": 17.49,
+          "volatility": 17.5,
           "maxDrawdown": -38.8,
-          "volume": 162133,
-          "lastUpdate": "2026-11-26T04:37:48.131179"
+          "volume": 65635,
+          "lastUpdate": "2026-11-27T04:41:59.908096"
         },
         {
           "ticker": "319640",
           "name": "TIGER 골드선물(H)",
-          "price": 20880.0,
-          "priceChange": 355.0,
-          "priceChangePct": 1.73,
+          "price": 21170.0,
+          "priceChange": 320.0,
+          "priceChangePct": 1.53,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.5,
-          "dividendYield": 1.3,
+          "dividendYield": 1.28,
           "returns": {
-            "1W": 0.6,
-            "1M": -10.9,
-            "3M": -23.4,
-            "6M": -22.7,
-            "1Y": -18.21,
-            "3Y": 55.67,
-            "5Y": 62.2
+            "1W": 2.0,
+            "1M": -9.49,
+            "3M": -21.95,
+            "6M": -20.89,
+            "1Y": -16.73,
+            "3Y": 56.56,
+            "5Y": 64.45
           },
           "priceReturns": {
-            "1W": 0.6,
-            "1M": -10.9,
-            "3M": -23.4,
-            "6M": -22.7,
-            "1Y": -19.01,
-            "3Y": 54.15,
-            "5Y": 60.62
+            "1W": 2.0,
+            "1M": -9.49,
+            "3M": -21.95,
+            "6M": -20.89,
+            "1Y": -17.55,
+            "3Y": 55.03,
+            "5Y": 62.85
           },
           "cagr": {
-            "3Y": 15.9,
-            "5Y": 10.16
+            "3Y": 16.12,
+            "5Y": 10.46
           },
           "volatility": 19.36,
           "maxDrawdown": -39.48,
-          "volume": 19764,
-          "lastUpdate": "2026-11-26T04:37:49.413913"
+          "volume": 11959,
+          "lastUpdate": "2026-11-27T04:42:01.241833"
         },
         {
           "ticker": "217770",
           "name": "TIGER 원유선물인버스(H)",
-          "price": 1144.0,
-          "priceChange": -37.0,
-          "priceChangePct": -3.13,
+          "price": 1121.0,
+          "priceChange": -22.0,
+          "priceChangePct": -1.92,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.45,
-          "dividendYield": 1.75,
+          "dividendYield": 1.78,
           "returns": {
-            "1W": -1.12,
-            "1M": 15.67,
-            "3M": -12.94,
-            "6M": -12.14,
-            "1Y": -58.77,
-            "3Y": -61.84,
-            "5Y": -78.01
+            "1W": -3.11,
+            "1M": 13.58,
+            "3M": -14.56,
+            "6M": -13.77,
+            "1Y": -59.38,
+            "3Y": -63.34,
+            "5Y": -78.45
           },
           "priceReturns": {
-            "1W": -1.12,
-            "1M": 15.67,
-            "3M": -12.94,
-            "6M": -12.14,
-            "1Y": -59.07,
-            "3Y": -62.12,
-            "5Y": -78.17
+            "1W": -3.11,
+            "1M": 13.58,
+            "3M": -14.56,
+            "6M": -13.77,
+            "1Y": -59.68,
+            "3Y": -63.6,
+            "5Y": -78.61
           },
           "cagr": {
-            "3Y": -27.47,
-            "5Y": -26.13
+            "3Y": -28.43,
+            "5Y": -26.43
           },
           "volatility": 44.59,
           "maxDrawdown": -96.62,
-          "volume": 221066,
-          "lastUpdate": "2026-11-26T04:37:50.781554"
+          "volume": 178948,
+          "lastUpdate": "2026-11-27T04:42:02.605051"
         },
         {
           "ticker": "261220",
           "name": "KODEX WTI원유선물(H)",
-          "price": 25235.0,
-          "priceChange": 1035.0,
-          "priceChangePct": 4.28,
+          "price": 25665.0,
+          "priceChange": 435.0,
+          "priceChangePct": 1.72,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.5,
           "dividendYield": 0,
           "returns": {
-            "1W": 1.75,
-            "1M": -15.26,
-            "3M": 10.87,
-            "6M": 1.08,
-            "1Y": 87.41,
-            "3Y": 74.46,
-            "5Y": 113.49
+            "1W": 3.49,
+            "1M": -14.14,
+            "3M": 12.22,
+            "6M": 3.05,
+            "1Y": 90.11,
+            "3Y": 80.87,
+            "5Y": 117.13
           },
           "priceReturns": {
-            "1W": 1.75,
-            "1M": -15.26,
-            "3M": 10.87,
-            "6M": 1.08,
-            "1Y": 87.41,
-            "3Y": 74.46,
-            "5Y": 113.49
+            "1W": 3.49,
+            "1M": -14.14,
+            "3M": 12.22,
+            "6M": 3.05,
+            "1Y": 90.11,
+            "3Y": 80.87,
+            "5Y": 117.13
           },
           "cagr": {
-            "3Y": 20.38,
-            "5Y": 16.38
+            "3Y": 21.84,
+            "5Y": 16.77
           },
           "volatility": 43.86,
           "maxDrawdown": -88.57,
-          "volume": 22705,
-          "lastUpdate": "2026-11-26T04:37:52.326124"
+          "volume": 26226,
+          "lastUpdate": "2026-11-27T04:42:03.926858"
         },
         {
           "ticker": "439870",
           "name": "KODEX 국고채30년액티브",
-          "price": 98070.0,
-          "priceChange": -250.0,
-          "priceChangePct": -0.25,
+          "price": 98655.0,
+          "priceChange": 40.0,
+          "priceChangePct": 0.04,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.45,
-          "dividendYield": 1.74,
+          "dividendYield": 1.73,
           "returns": {
-            "1W": 0.81,
-            "1M": 3.93,
-            "3M": 12.67,
-            "6M": 4.3,
-            "1Y": -11.49,
-            "3Y": 1.41,
+            "1W": 1.41,
+            "1M": 4.38,
+            "3M": 11.78,
+            "6M": 4.38,
+            "1Y": -9.81,
+            "3Y": 2.16,
             "5Y": null
           },
           "priceReturns": {
-            "1W": 0.81,
-            "1M": 3.93,
-            "3M": 12.67,
-            "6M": 4.3,
-            "1Y": -12.86,
-            "3Y": -0.15,
+            "1W": 1.41,
+            "1M": 4.38,
+            "3M": 11.78,
+            "6M": 4.38,
+            "1Y": -11.2,
+            "3Y": 0.58,
             "5Y": null
           },
           "cagr": {
-            "3Y": 0.47
+            "3Y": 0.71
           },
-          "volatility": 13.09,
+          "volatility": 13.08,
           "maxDrawdown": -32.21,
-          "volume": 12873,
-          "lastUpdate": "2026-11-26T04:37:53.585350"
+          "volume": 11768,
+          "lastUpdate": "2026-11-27T04:42:05.179869"
         },
         {
           "ticker": "091220",
           "name": "TIGER 은행",
-          "price": 14940.0,
-          "priceChange": -70.0,
-          "priceChangePct": -0.47,
+          "price": 14725.0,
+          "priceChange": -140.0,
+          "priceChangePct": -0.94,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.5,
-          "dividendYield": 3.37,
+          "dividendYield": 3.42,
           "returns": {
-            "1W": -1.26,
-            "1M": 4.53,
-            "3M": -10.02,
-            "6M": -3.57,
-            "1Y": 18.14,
-            "3Y": 154.59,
-            "5Y": 145.9
+            "1W": -2.68,
+            "1M": 3.14,
+            "3M": -11.98,
+            "6M": -3.17,
+            "1Y": 16.79,
+            "3Y": 152.64,
+            "5Y": 142.36
           },
           "priceReturns": {
-            "1W": -1.26,
-            "1M": 4.18,
-            "3M": -10.32,
-            "6M": -4.78,
-            "1Y": 14.4,
-            "3Y": 125.51,
-            "5Y": 92.9
+            "1W": -2.68,
+            "1M": 2.79,
+            "3M": -12.27,
+            "6M": -4.38,
+            "1Y": 13.1,
+            "3Y": 123.78,
+            "5Y": 90.12
           },
           "cagr": {
-            "3Y": 36.55,
-            "5Y": 19.72
+            "3Y": 36.2,
+            "5Y": 19.37
           },
           "volatility": 26.5,
           "maxDrawdown": -57.3,
-          "volume": 15943,
-          "lastUpdate": "2026-11-26T04:37:54.989051"
+          "volume": 9294,
+          "lastUpdate": "2026-11-27T04:42:06.681144"
         },
         {
           "ticker": "334690",
           "name": "RISE 팔라듐선물(H)",
-          "price": 3955.0,
-          "priceChange": 185.0,
-          "priceChangePct": 4.91,
+          "price": 4100.0,
+          "priceChange": 170.0,
+          "priceChangePct": 4.33,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.5,
-          "dividendYield": 0.99,
+          "dividendYield": 0.95,
           "returns": {
-            "1W": -0.88,
-            "1M": -14.95,
-            "3M": -34.95,
-            "6M": -38.59,
-            "1Y": -42.5,
-            "3Y": -29.03,
-            "5Y": -63.05
+            "1W": 2.76,
+            "1M": -10.58,
+            "3M": -32.06,
+            "6M": -35.74,
+            "1Y": -41.11,
+            "3Y": -28.29,
+            "5Y": -61.69
           },
           "priceReturns": {
-            "1W": -0.88,
-            "1M": -14.95,
-            "3M": -34.95,
-            "6M": -38.59,
-            "1Y": -42.72,
-            "3Y": -29.31,
-            "5Y": -63.19
+            "1W": 2.76,
+            "1M": -10.58,
+            "3M": -32.06,
+            "6M": -35.74,
+            "1Y": -41.34,
+            "3Y": -28.57,
+            "5Y": -61.84
           },
           "cagr": {
-            "3Y": -10.8,
-            "5Y": -18.05
+            "3Y": -10.49,
+            "5Y": -17.46
           },
-          "volatility": 41.6,
+          "volatility": 41.61,
           "maxDrawdown": -79.0,
-          "volume": 13456,
-          "lastUpdate": "2026-11-26T04:37:56.264163"
+          "volume": 4302,
+          "lastUpdate": "2026-11-27T04:42:07.998288"
         }
       ]
     },
@@ -8023,150 +8023,150 @@
         {
           "ticker": "195970",
           "name": "PLUS 선진국MSCI(합성 H)",
-          "price": 15235.0,
-          "priceChange": 255.0,
-          "priceChangePct": 1.7,
+          "price": 15335.0,
+          "priceChange": 195.0,
+          "priceChangePct": 1.29,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.3,
           "dividendYield": 0.03,
           "returns": {
-            "1W": 1.63,
-            "1M": -3.21,
-            "3M": -8.44,
-            "6M": -3.33,
-            "1Y": 6.76,
-            "3Y": 42.03,
-            "5Y": 25.64
+            "1W": 2.3,
+            "1M": -2.67,
+            "3M": -7.54,
+            "6M": -4.16,
+            "1Y": 6.16,
+            "3Y": 42.37,
+            "5Y": 26.46
           },
           "priceReturns": {
-            "1W": 1.63,
-            "1M": -3.21,
-            "3M": -8.44,
-            "6M": -3.33,
-            "1Y": 6.73,
-            "3Y": 41.99,
-            "5Y": 25.6
+            "1W": 2.3,
+            "1M": -2.67,
+            "3M": -7.54,
+            "6M": -4.16,
+            "1Y": 6.12,
+            "3Y": 42.32,
+            "5Y": 26.42
           },
           "cagr": {
-            "3Y": 12.41,
-            "5Y": 4.67
+            "3Y": 12.5,
+            "5Y": 4.81
           },
-          "volatility": 18.46,
+          "volatility": 18.45,
           "maxDrawdown": -40.52,
-          "volume": 2185,
-          "lastUpdate": "2026-11-26T04:37:57.604580"
+          "volume": 2093,
+          "lastUpdate": "2026-11-27T04:42:09.409103"
         },
         {
           "ticker": "192720",
           "name": "파워 고배당저변동성",
-          "price": 51555.0,
-          "priceChange": -165.0,
-          "priceChangePct": -0.32,
+          "price": 51230.0,
+          "priceChange": -35.0,
+          "priceChangePct": -0.07,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.3,
-          "dividendYield": 3.26,
+          "dividendYield": 3.28,
           "returns": {
-            "1W": -0.07,
-            "1M": -0.15,
-            "3M": -12.23,
-            "6M": -14.1,
-            "1Y": 14.82,
-            "3Y": 102.7,
-            "5Y": 110.69
+            "1W": -0.7,
+            "1M": -0.57,
+            "3M": -12.42,
+            "6M": -12.3,
+            "1Y": 13.69,
+            "3Y": 100.44,
+            "5Y": 109.36
           },
           "priceReturns": {
-            "1W": -0.07,
-            "1M": -0.71,
-            "3M": -12.73,
-            "6M": -14.82,
-            "1Y": 11.59,
-            "3Y": 80.89,
-            "5Y": 74.5
+            "1W": -0.7,
+            "1M": -1.13,
+            "3M": -12.92,
+            "6M": -13.04,
+            "1Y": 10.49,
+            "3Y": 78.88,
+            "5Y": 73.4
           },
           "cagr": {
-            "3Y": 26.56,
-            "5Y": 16.07
+            "3Y": 26.08,
+            "5Y": 15.93
           },
           "volatility": 18.69,
           "maxDrawdown": -49.82,
-          "volume": 593,
-          "lastUpdate": "2026-11-26T04:37:59.168736"
+          "volume": 456,
+          "lastUpdate": "2026-11-27T04:42:10.868100"
         },
         {
           "ticker": "195980",
           "name": "PLUS 신흥국MSCI(합성 H)",
-          "price": 12835.0,
-          "priceChange": 55.0,
-          "priceChangePct": 0.43,
+          "price": 13045.0,
+          "priceChange": 340.0,
+          "priceChangePct": 2.68,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.3,
           "dividendYield": 0.04,
           "returns": {
-            "1W": 1.02,
-            "1M": -8.19,
-            "3M": -15.22,
-            "6M": -15.59,
-            "1Y": 4.6,
-            "3Y": 47.0,
-            "5Y": 7.95
+            "1W": 2.68,
+            "1M": -7.45,
+            "3M": -14.26,
+            "6M": -15.29,
+            "1Y": 6.06,
+            "3Y": 46.72,
+            "5Y": 9.71
           },
           "priceReturns": {
-            "1W": 1.02,
-            "1M": -8.19,
-            "3M": -15.22,
-            "6M": -15.59,
-            "1Y": 4.56,
-            "3Y": 46.94,
-            "5Y": 7.9
+            "1W": 2.68,
+            "1M": -7.45,
+            "3M": -14.26,
+            "6M": -15.29,
+            "1Y": 6.01,
+            "3Y": 46.66,
+            "5Y": 9.67
           },
           "cagr": {
-            "3Y": 13.7,
-            "5Y": 1.54
+            "3Y": 13.63,
+            "5Y": 1.87
           },
-          "volatility": 19.21,
+          "volatility": 19.23,
           "maxDrawdown": -43.02,
-          "volume": 20177,
-          "lastUpdate": "2026-11-26T04:38:00.724640"
+          "volume": 7358,
+          "lastUpdate": "2026-11-27T04:42:12.217534"
         },
         {
           "ticker": "213630",
           "name": "PLUS 미국다우존스고배당주(합성 H)",
-          "price": 20765.0,
-          "priceChange": 620.0,
-          "priceChangePct": 3.08,
+          "price": 21035.0,
+          "priceChange": 365.0,
+          "priceChangePct": 1.77,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.3,
-          "dividendYield": 0.9,
+          "dividendYield": 0.89,
           "returns": {
-            "1W": -0.67,
-            "1M": -0.62,
-            "3M": -1.12,
-            "6M": 2.37,
-            "1Y": 14.18,
-            "3Y": 47.19,
-            "5Y": 32.33
+            "1W": 0.62,
+            "1M": 0.89,
+            "3M": -1.04,
+            "6M": 5.2,
+            "1Y": 14.82,
+            "3Y": 49.0,
+            "5Y": 34.05
           },
           "priceReturns": {
-            "1W": -0.67,
-            "1M": -0.62,
-            "3M": -1.12,
-            "6M": 2.37,
-            "1Y": 13.04,
-            "3Y": 45.72,
-            "5Y": 31.01
+            "1W": 0.62,
+            "1M": 0.89,
+            "3M": -1.04,
+            "6M": 5.2,
+            "1Y": 13.67,
+            "3Y": 47.51,
+            "5Y": 32.71
           },
           "cagr": {
-            "3Y": 13.75,
-            "5Y": 5.76
+            "3Y": 14.22,
+            "5Y": 6.04
           },
           "volatility": 17.51,
           "maxDrawdown": -42.59,
-          "volume": 21570,
-          "lastUpdate": "2026-11-26T04:38:02.032599"
+          "volume": 467,
+          "lastUpdate": "2026-11-27T04:42:13.688758"
         }
       ]
     },
@@ -8177,113 +8177,113 @@
         {
           "ticker": "182480",
           "name": "TIGER 미국MSCI리츠(합성 H)",
-          "price": 13335.0,
-          "priceChange": 95.0,
-          "priceChangePct": 0.72,
+          "price": 13310.0,
+          "priceChange": -20.0,
+          "priceChangePct": -0.15,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.29,
-          "dividendYield": 3.29,
+          "dividendYield": 3.3,
           "returns": {
-            "1W": 1.91,
-            "1M": 2.43,
-            "3M": -4.18,
-            "6M": -1.57,
-            "1Y": 8.9,
-            "3Y": 31.11,
-            "5Y": -1.58
+            "1W": 1.72,
+            "1M": 1.89,
+            "3M": -4.36,
+            "6M": -1.86,
+            "1Y": 7.85,
+            "3Y": 31.21,
+            "5Y": -1.77
           },
           "priceReturns": {
-            "1W": 1.91,
-            "1M": 2.11,
-            "3M": -4.95,
-            "6M": -3.12,
-            "1Y": 5.33,
-            "3Y": 16.97,
-            "5Y": -17.15
+            "1W": 1.72,
+            "1M": 1.56,
+            "3M": -5.13,
+            "6M": -3.41,
+            "1Y": 4.47,
+            "3Y": 17.06,
+            "5Y": -17.3
           },
           "cagr": {
-            "3Y": 9.45,
-            "5Y": -0.32
+            "3Y": 9.48,
+            "5Y": -0.36
           },
           "volatility": 20.66,
           "maxDrawdown": -44.09,
-          "volume": 4050,
-          "lastUpdate": "2026-11-26T04:38:03.607557"
+          "volume": 2929,
+          "lastUpdate": "2026-11-27T04:42:15.258632"
         },
         {
           "ticker": "292190",
           "name": "KODEX KRX300",
-          "price": 32835.0,
-          "priceChange": 405.0,
-          "priceChangePct": 1.25,
+          "price": 34020.0,
+          "priceChange": 1470.0,
+          "priceChangePct": 4.52,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.12,
-          "dividendYield": 1.52,
+          "dividendYield": 1.46,
           "returns": {
-            "1W": -2.42,
-            "1M": -13.92,
-            "3M": -31.01,
-            "6M": -41.92,
-            "1Y": 27.98,
-            "3Y": 119.18,
-            "5Y": 99.32
+            "1W": 1.1,
+            "1M": -13.82,
+            "3M": -29.19,
+            "6M": -41.46,
+            "1Y": 31.63,
+            "3Y": 128.03,
+            "5Y": 106.51
           },
           "priceReturns": {
-            "1W": -2.42,
-            "1M": -14.06,
-            "3M": -31.11,
-            "6M": -42.15,
-            "1Y": 26.53,
-            "3Y": 108.15,
-            "5Y": 82.42
+            "1W": 1.1,
+            "1M": -13.95,
+            "3M": -29.3,
+            "6M": -41.69,
+            "1Y": 30.15,
+            "3Y": 116.55,
+            "5Y": 89.0
           },
           "cagr": {
-            "3Y": 29.9,
-            "5Y": 14.79
+            "3Y": 31.62,
+            "5Y": 15.61
           },
-          "volatility": 28.61,
+          "volatility": 28.64,
           "maxDrawdown": -50.34,
-          "volume": 1956,
-          "lastUpdate": "2026-11-26T04:38:04.982641"
+          "volume": 1848,
+          "lastUpdate": "2026-11-27T04:42:16.745308"
         },
         {
           "ticker": "329200",
           "name": "TIGER 리츠부동산인프라",
-          "price": 3640.0,
-          "priceChange": -25.0,
-          "priceChangePct": -0.68,
+          "price": 3645.0,
+          "priceChange": -15.0,
+          "priceChangePct": -0.41,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.29,
-          "dividendYield": 10.88,
+          "dividendYield": 10.86,
           "returns": {
-            "1W": -2.8,
-            "1M": -7.78,
-            "3M": -9.01,
-            "6M": -11.43,
-            "1Y": -10.33,
-            "3Y": 8.23,
-            "5Y": -13.86
+            "1W": -2.67,
+            "1M": -8.34,
+            "3M": -8.33,
+            "6M": -11.1,
+            "1Y": -10.47,
+            "3Y": 8.51,
+            "5Y": -13.74
           },
           "priceReturns": {
-            "1W": -2.8,
-            "1M": -8.54,
-            "3M": -11.22,
-            "6M": -15.64,
-            "1Y": -18.2,
-            "3Y": -15.35,
-            "5Y": -39.18
+            "1W": -2.67,
+            "1M": -9.1,
+            "3M": -10.55,
+            "6M": -15.33,
+            "1Y": -17.72,
+            "3Y": -15.13,
+            "5Y": -39.1
           },
           "cagr": {
-            "3Y": 2.67,
-            "5Y": -2.94
+            "3Y": 2.76,
+            "5Y": -2.91
           },
           "volatility": 13.64,
           "maxDrawdown": -36.25,
-          "volume": 1889438,
-          "lastUpdate": "2026-11-26T04:38:06.648387"
+          "volume": 1300269,
+          "lastUpdate": "2026-11-27T04:42:18.085680"
         }
       ]
     },
@@ -8294,38 +8294,38 @@
         {
           "ticker": "437080",
           "name": "KODEX 미국종합채권ESG액티브(H)",
-          "price": 95310.0,
-          "priceChange": 85.0,
-          "priceChangePct": 0.09,
+          "price": 94670.0,
+          "priceChange": -715.0,
+          "priceChangePct": -0.75,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.49,
-          "dividendYield": 4.76,
+          "dividendYield": 4.79,
           "returns": {
-            "1W": 0.43,
-            "1M": 0.47,
-            "3M": -0.97,
-            "6M": -1.47,
-            "1Y": -2.58,
-            "3Y": 7.58,
+            "1W": -0.24,
+            "1M": -0.26,
+            "3M": -1.68,
+            "6M": -2.27,
+            "1Y": -3.41,
+            "3Y": 6.73,
             "5Y": null
           },
           "priceReturns": {
-            "1W": 0.43,
-            "1M": 0.03,
-            "3M": -2.22,
-            "6M": -3.83,
-            "1Y": -6.95,
-            "3Y": -0.69,
+            "1W": -0.24,
+            "1M": -0.7,
+            "3M": -2.92,
+            "6M": -4.61,
+            "1Y": -7.4,
+            "3Y": -1.47,
             "5Y": null
           },
           "cagr": {
-            "3Y": 2.46
+            "3Y": 2.19
           },
-          "volatility": 5.67,
+          "volatility": 5.68,
           "maxDrawdown": -9.19,
-          "volume": 664,
-          "lastUpdate": "2026-11-26T04:38:08.916398"
+          "volume": 3263,
+          "lastUpdate": "2026-11-27T04:42:20.752536"
         }
       ]
     },
@@ -8336,111 +8336,111 @@
         {
           "ticker": "381170",
           "name": "TIGER 미국테크TOP10 INDXX",
-          "price": 26930.0,
-          "priceChange": 295.0,
-          "priceChangePct": 1.11,
+          "price": 27280.0,
+          "priceChange": 490.0,
+          "priceChangePct": 1.83,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.49,
-          "dividendYield": 0.29,
+          "dividendYield": 0.28,
           "returns": {
-            "1W": 0.92,
-            "1M": -8.53,
-            "3M": -11.31,
-            "6M": -22.31,
-            "1Y": -13.82,
-            "3Y": 83.59,
-            "5Y": 104.45
+            "1W": 2.23,
+            "1M": -7.81,
+            "3M": -10.41,
+            "6M": -20.39,
+            "1Y": -12.88,
+            "3Y": 87.51,
+            "5Y": 107.1
           },
           "priceReturns": {
-            "1W": 0.92,
-            "1M": -8.53,
-            "3M": -11.31,
-            "6M": -22.31,
-            "1Y": -14.03,
-            "3Y": 83.13,
-            "5Y": 103.94
+            "1W": 2.23,
+            "1M": -7.81,
+            "3M": -10.41,
+            "6M": -20.39,
+            "1Y": -13.09,
+            "3Y": 87.04,
+            "5Y": 106.59
           },
           "cagr": {
-            "3Y": 22.45,
-            "5Y": 15.38
+            "3Y": 23.31,
+            "5Y": 15.67
           },
           "volatility": 25.08,
           "maxDrawdown": -40.59,
-          "volume": 327872,
-          "lastUpdate": "2026-11-26T04:38:10.193408"
+          "volume": 602514,
+          "lastUpdate": "2026-11-27T04:42:22.227745"
         },
         {
           "ticker": "449770",
           "name": "KIWOOM 미국S&P500",
-          "price": 19260.0,
-          "priceChange": 230.0,
-          "priceChangePct": 1.21,
+          "price": 19420.0,
+          "priceChange": 210.0,
+          "priceChangePct": 1.09,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.49,
-          "dividendYield": 1.12,
+          "dividendYield": 1.11,
           "returns": {
-            "1W": 1.72,
-            "1M": -3.75,
-            "3M": -8.43,
-            "6M": -13.84,
-            "1Y": -1.88,
-            "3Y": 66.41,
+            "1W": 2.56,
+            "1M": -3.6,
+            "3M": -7.75,
+            "6M": -13.01,
+            "1Y": -1.36,
+            "3Y": 68.5,
             "5Y": null
           },
           "priceReturns": {
-            "1W": 1.72,
-            "1M": -3.99,
-            "3M": -8.66,
-            "6M": -14.25,
-            "1Y": -2.9,
-            "3Y": 61.78,
+            "1W": 2.56,
+            "1M": -3.84,
+            "3M": -7.98,
+            "6M": -13.42,
+            "1Y": -2.39,
+            "3Y": 63.81,
             "5Y": null
           },
           "cagr": {
-            "3Y": 18.5
+            "3Y": 19.0
           },
-          "volatility": 15.39,
+          "volatility": 15.38,
           "maxDrawdown": -19.24,
-          "volume": 20242,
-          "lastUpdate": "2026-11-26T04:38:11.462472"
+          "volume": 6022,
+          "lastUpdate": "2026-11-27T04:42:23.667173"
         },
         {
           "ticker": "461900",
           "name": "PLUS 미국테크TOP10",
-          "price": 19700.0,
-          "priceChange": 225.0,
-          "priceChangePct": 1.16,
+          "price": 20000.0,
+          "priceChange": 355.0,
+          "priceChangePct": 1.81,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.49,
           "dividendYield": 0.08,
           "returns": {
-            "1W": 0.36,
-            "1M": -8.05,
-            "3M": -9.8,
-            "6M": -20.61,
-            "1Y": -12.76,
-            "3Y": 82.56,
+            "1W": 1.88,
+            "1M": -7.32,
+            "3M": -9.19,
+            "6M": -18.62,
+            "1Y": -11.62,
+            "3Y": 86.81,
             "5Y": null
           },
           "priceReturns": {
-            "1W": 0.36,
-            "1M": -8.05,
-            "3M": -9.8,
-            "6M": -20.61,
-            "1Y": -12.81,
-            "3Y": 82.32,
+            "1W": 1.88,
+            "1M": -7.32,
+            "3M": -9.19,
+            "6M": -18.62,
+            "1Y": -11.68,
+            "3Y": 86.57,
             "5Y": null
           },
           "cagr": {
-            "3Y": 22.22
+            "3Y": 23.16
           },
           "volatility": 24.25,
           "maxDrawdown": -30.8,
-          "volume": 443,
-          "lastUpdate": "2026-11-26T04:38:12.712254"
+          "volume": 165,
+          "lastUpdate": "2026-11-27T04:42:25.120640"
         }
       ]
     },
@@ -8451,38 +8451,38 @@
         {
           "ticker": "458730",
           "name": "TIGER 미국배당다우존스",
-          "price": 15015.0,
-          "priceChange": 165.0,
-          "priceChangePct": 1.11,
+          "price": 15050.0,
+          "priceChange": 40.0,
+          "priceChangePct": 0.27,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.09,
           "dividendYield": 2.92,
           "returns": {
-            "1W": 3.52,
-            "1M": 1.8,
-            "3M": -1.84,
-            "6M": -3.42,
-            "1Y": 21.79,
-            "3Y": 66.83,
+            "1W": 3.76,
+            "1M": 1.93,
+            "3M": -1.23,
+            "6M": -2.11,
+            "1Y": 21.47,
+            "3Y": 67.05,
             "5Y": null
           },
           "priceReturns": {
-            "1W": 3.52,
-            "1M": 1.56,
-            "3M": -2.53,
-            "6M": -4.82,
-            "1Y": 18.14,
-            "3Y": 50.38,
+            "1W": 3.76,
+            "1M": 1.69,
+            "3M": -1.92,
+            "6M": -3.53,
+            "1Y": 18.18,
+            "3Y": 50.58,
             "5Y": null
           },
           "cagr": {
-            "3Y": 18.6
+            "3Y": 18.65
           },
-          "volatility": 14.12,
+          "volatility": 14.11,
           "maxDrawdown": -13.12,
-          "volume": 980634,
-          "lastUpdate": "2026-11-26T04:38:13.982570"
+          "volume": 954591,
+          "lastUpdate": "2026-11-27T04:42:26.676995"
         }
       ]
     },
@@ -8493,185 +8493,185 @@
         {
           "ticker": "360750",
           "name": "TIGER 미국S&P500",
-          "price": 24090.0,
-          "priceChange": 285.0,
-          "priceChangePct": 1.2,
+          "price": 24280.0,
+          "priceChange": 270.0,
+          "priceChangePct": 1.12,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.07,
-          "dividendYield": 1.05,
+          "dividendYield": 1.04,
           "returns": {
-            "1W": 1.8,
-            "1M": -3.72,
-            "3M": -8.31,
-            "6M": -13.81,
-            "1Y": -1.49,
-            "3Y": 67.55,
-            "5Y": 82.33
+            "1W": 2.6,
+            "1M": -3.52,
+            "3M": -7.69,
+            "6M": -12.93,
+            "1Y": -1.11,
+            "3Y": 69.61,
+            "5Y": 83.77
           },
           "priceReturns": {
-            "1W": 1.8,
-            "1M": -3.95,
-            "3M": -8.52,
-            "6M": -14.22,
-            "1Y": -2.45,
-            "3Y": 61.79,
-            "5Y": 72.63
+            "1W": 2.6,
+            "1M": -3.75,
+            "3M": -7.91,
+            "6M": -13.35,
+            "1Y": -2.08,
+            "3Y": 63.78,
+            "5Y": 73.99
           },
           "cagr": {
-            "3Y": 18.77,
-            "5Y": 12.76
+            "3Y": 19.26,
+            "5Y": 12.94
           },
-          "volatility": 15.81,
+          "volatility": 15.8,
           "maxDrawdown": -19.15,
-          "volume": 14509921,
-          "lastUpdate": "2026-11-26T04:38:15.504561"
+          "volume": 16041924,
+          "lastUpdate": "2026-11-27T04:42:27.999466"
         },
         {
           "ticker": "379800",
           "name": "KODEX 미국S&P500",
-          "price": 21835.0,
-          "priceChange": 265.0,
-          "priceChangePct": 1.23,
+          "price": 22015.0,
+          "priceChange": 260.0,
+          "priceChangePct": 1.2,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.07,
-          "dividendYield": 2.23,
+          "dividendYield": 2.21,
           "returns": {
-            "1W": 1.82,
-            "1M": -3.71,
-            "3M": -8.26,
-            "6M": -13.81,
-            "1Y": -1.46,
-            "3Y": 67.91,
-            "5Y": 84.74
+            "1W": 2.66,
+            "1M": -3.57,
+            "3M": -7.67,
+            "6M": -12.88,
+            "1Y": -0.99,
+            "3Y": 69.99,
+            "5Y": 86.26
           },
           "priceReturns": {
-            "1W": 1.82,
-            "1M": -4.19,
-            "3M": -8.72,
-            "6M": -14.71,
-            "1Y": -3.47,
-            "3Y": 62.34,
-            "5Y": 78.61
+            "1W": 2.66,
+            "1M": -4.05,
+            "3M": -8.14,
+            "6M": -13.79,
+            "1Y": -3.02,
+            "3Y": 64.35,
+            "5Y": 80.08
           },
           "cagr": {
-            "3Y": 18.86,
-            "5Y": 13.06
+            "3Y": 19.35,
+            "5Y": 13.25
           },
           "volatility": 15.77,
           "maxDrawdown": -19.16,
-          "volume": 11448284,
-          "lastUpdate": "2026-11-26T04:38:16.799245"
+          "volume": 14538856,
+          "lastUpdate": "2026-11-27T04:42:29.461012"
         },
         {
           "ticker": "360200",
           "name": "ACE 미국S&P500",
-          "price": 24360.0,
-          "priceChange": 300.0,
-          "priceChangePct": 1.25,
+          "price": 24555.0,
+          "priceChange": 265.0,
+          "priceChangePct": 1.09,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.07,
           "dividendYield": 1.03,
           "returns": {
-            "1W": 1.82,
-            "1M": -3.67,
-            "3M": -8.3,
-            "6M": -13.77,
-            "1Y": -1.44,
-            "3Y": 67.5,
-            "5Y": 82.92
+            "1W": 2.63,
+            "1M": -3.51,
+            "3M": -7.65,
+            "6M": -12.88,
+            "1Y": -0.98,
+            "3Y": 69.58,
+            "5Y": 84.38
           },
           "priceReturns": {
-            "1W": 1.82,
-            "1M": -3.89,
-            "3M": -8.51,
-            "6M": -14.18,
-            "1Y": -2.38,
-            "3Y": 61.91,
-            "5Y": 73.26
+            "1W": 2.63,
+            "1M": -3.72,
+            "3M": -7.86,
+            "6M": -13.29,
+            "1Y": -1.94,
+            "3Y": 63.92,
+            "5Y": 74.64
           },
           "cagr": {
-            "3Y": 18.76,
-            "5Y": 12.84
+            "3Y": 19.25,
+            "5Y": 13.02
           },
           "volatility": 15.63,
           "maxDrawdown": -19.12,
-          "volume": 282009,
-          "lastUpdate": "2026-11-26T04:38:18.254067"
+          "volume": 261214,
+          "lastUpdate": "2026-11-27T04:42:30.951652"
         },
         {
           "ticker": "448290",
           "name": "TIGER 미국S&P500(H)",
-          "price": 16680.0,
-          "priceChange": 205.0,
-          "priceChangePct": 1.24,
+          "price": 16835.0,
+          "priceChange": 210.0,
+          "priceChangePct": 1.26,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.07,
-          "dividendYield": 0.98,
+          "dividendYield": 0.97,
           "returns": {
-            "1W": 1.4,
-            "1M": -5.26,
-            "3M": -5.82,
-            "6M": -4.38,
-            "1Y": 5.29,
-            "3Y": 53.22,
+            "1W": 2.34,
+            "1M": -4.94,
+            "3M": -5.32,
+            "6M": -3.51,
+            "1Y": 5.83,
+            "3Y": 55.13,
             "5Y": null
           },
           "priceReturns": {
-            "1W": 1.4,
-            "1M": -5.47,
-            "3M": -6.03,
-            "6M": -4.82,
-            "1Y": 4.28,
-            "3Y": 50.54,
+            "1W": 2.34,
+            "1M": -5.15,
+            "3M": -5.53,
+            "6M": -3.96,
+            "1Y": 4.83,
+            "3Y": 52.42,
             "5Y": null
           },
           "cagr": {
-            "3Y": 15.28
+            "3Y": 15.76
           },
           "volatility": 16.6,
           "maxDrawdown": -20.87,
-          "volume": 59497,
-          "lastUpdate": "2026-11-26T04:38:19.533906"
+          "volume": 33412,
+          "lastUpdate": "2026-11-27T04:42:32.213013"
         },
         {
           "ticker": "449180",
           "name": "KODEX 미국S&P500(H)",
-          "price": 16095.0,
-          "priceChange": 190.0,
-          "priceChangePct": 1.19,
+          "price": 16260.0,
+          "priceChange": 220.0,
+          "priceChangePct": 1.37,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.07,
-          "dividendYield": 1.04,
+          "dividendYield": 1.03,
           "returns": {
-            "1W": 1.26,
-            "1M": -5.3,
-            "3M": -5.69,
-            "6M": -4.17,
-            "1Y": 5.41,
-            "3Y": 52.89,
+            "1W": 2.3,
+            "1M": -4.89,
+            "3M": -5.16,
+            "6M": -3.22,
+            "1Y": 6.11,
+            "3Y": 54.95,
             "5Y": null
           },
           "priceReturns": {
-            "1W": 1.26,
-            "1M": -5.55,
-            "3M": -5.93,
-            "6M": -4.65,
-            "1Y": 4.34,
-            "3Y": 48.14,
+            "1W": 2.3,
+            "1M": -5.13,
+            "3M": -5.41,
+            "6M": -3.7,
+            "1Y": 5.04,
+            "3Y": 50.14,
             "5Y": null
           },
           "cagr": {
-            "3Y": 15.2
+            "3Y": 15.72
           },
           "volatility": 17.19,
           "maxDrawdown": -20.79,
-          "volume": 181177,
-          "lastUpdate": "2026-11-26T04:38:20.783143"
+          "volume": 235672,
+          "lastUpdate": "2026-11-27T04:42:33.652938"
         }
       ]
     },
@@ -8682,119 +8682,119 @@
         {
           "ticker": "133690",
           "name": "TIGER 미국나스닥100",
-          "price": 156380.0,
-          "priceChange": 2620.0,
-          "priceChangePct": 1.7,
+          "price": 158240.0,
+          "priceChange": 2580.0,
+          "priceChangePct": 1.66,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.07,
-          "dividendYield": 0.6,
+          "dividendYield": 0.59,
           "returns": {
-            "1W": 0.75,
-            "1M": -7.57,
-            "3M": -12.35,
-            "6M": -20.89,
-            "1Y": -3.74,
-            "3Y": 70.59,
-            "5Y": 84.37
+            "1W": 1.95,
+            "1M": -7.36,
+            "3M": -11.78,
+            "6M": -20.46,
+            "1Y": -3.03,
+            "3Y": 73.87,
+            "5Y": 86.56
           },
           "priceReturns": {
-            "1W": 0.75,
-            "1M": -7.68,
-            "3M": -12.46,
-            "6M": -21.1,
-            "1Y": -4.25,
-            "3Y": 67.52,
-            "5Y": 79.62
+            "1W": 1.95,
+            "1M": -7.48,
+            "3M": -11.89,
+            "6M": -20.68,
+            "1Y": -3.55,
+            "3Y": 70.75,
+            "5Y": 81.76
           },
           "cagr": {
-            "3Y": 19.49,
-            "5Y": 13.02
+            "3Y": 20.25,
+            "5Y": 13.28
           },
           "volatility": 20.62,
           "maxDrawdown": -31.02,
-          "volume": 1646145,
-          "lastUpdate": "2026-11-26T04:38:22.187126"
+          "volume": 2876210,
+          "lastUpdate": "2026-11-27T04:42:35.023258"
         },
         {
           "ticker": "379810",
           "name": "KODEX 미국나스닥100",
-          "price": 23360.0,
-          "priceChange": 425.0,
-          "priceChangePct": 1.85,
+          "price": 23640.0,
+          "priceChange": 395.0,
+          "priceChangePct": 1.7,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.07,
-          "dividendYield": 1.24,
+          "dividendYield": 1.23,
           "returns": {
-            "1W": 0.78,
-            "1M": -7.58,
-            "3M": -12.29,
-            "6M": -20.81,
-            "1Y": -3.55,
-            "3Y": 71.32,
-            "5Y": 86.06
+            "1W": 1.98,
+            "1M": -7.33,
+            "3M": -11.73,
+            "6M": -20.38,
+            "1Y": -2.85,
+            "3Y": 74.57,
+            "5Y": 88.29
           },
           "priceReturns": {
-            "1W": 0.78,
-            "1M": -7.83,
-            "3M": -12.53,
-            "6M": -21.27,
-            "1Y": -4.61,
-            "3Y": 68.24,
-            "5Y": 82.71
+            "1W": 1.98,
+            "1M": -7.58,
+            "3M": -11.97,
+            "6M": -20.84,
+            "1Y": -3.92,
+            "3Y": 71.43,
+            "5Y": 84.9
           },
           "cagr": {
-            "3Y": 19.66,
-            "5Y": 13.22
+            "3Y": 20.41,
+            "5Y": 13.49
           },
-          "volatility": 21.09,
+          "volatility": 21.08,
           "maxDrawdown": -31.03,
-          "volume": 9179225,
-          "lastUpdate": "2026-11-26T04:38:23.639632"
+          "volume": 15634232,
+          "lastUpdate": "2026-11-27T04:42:36.336540"
         },
         {
           "ticker": "367380",
           "name": "ACE 미국나스닥100",
-          "price": 26900.0,
-          "priceChange": 505.0,
-          "priceChangePct": 1.91,
+          "price": 27215.0,
+          "priceChange": 445.0,
+          "priceChangePct": 1.66,
           "currency": "KRW",
-          "currentDate": "2026-11-26",
+          "currentDate": "2026-11-27",
           "expenseRatio": 0.07,
           "dividendYield": 0.59,
           "returns": {
-            "1W": 0.82,
-            "1M": -7.57,
-            "3M": -12.33,
-            "6M": -20.84,
-            "1Y": -3.67,
-            "3Y": 70.63,
-            "5Y": 84.64
+            "1W": 2.01,
+            "1M": -7.33,
+            "3M": -11.76,
+            "6M": -20.44,
+            "1Y": -2.98,
+            "3Y": 73.82,
+            "5Y": 86.8
           },
           "priceReturns": {
-            "1W": 0.82,
-            "1M": -7.69,
-            "3M": -12.43,
-            "6M": -21.06,
-            "1Y": -4.19,
-            "3Y": 67.71,
-            "5Y": 80.11
+            "1W": 2.01,
+            "1M": -7.45,
+            "3M": -11.87,
+            "6M": -20.66,
+            "1Y": -3.49,
+            "3Y": 70.84,
+            "5Y": 82.22
           },
           "cagr": {
-            "3Y": 19.5,
-            "5Y": 13.05
+            "3Y": 20.24,
+            "5Y": 13.31
           },
-          "volatility": 21.14,
+          "volatility": 21.13,
           "maxDrawdown": -31.01,
-          "volume": 512694,
-          "lastUpdate": "2026-11-26T04:38:25.141578"
+          "volume": 340381,
+          "lastUpdate": "2026-11-27T04:42:37.629966"
         }
       ]
     }
   },
   "metadata": {
-    "lastUpdate": "2026-11-26T04:38:27.089929",
+    "lastUpdate": "2026-11-27T04:42:39.588045",
     "totalETFs": 229,
     "failedETFs": 4,
     "categories": 30,
@@ -8859,26 +8859,26 @@
       "id": "kospi",
       "label": "KOSPI",
       "currency": "KRW",
-      "currentValue": 4771.0,
-      "currentDate": "2026-11-26",
+      "currentValue": 4896.0,
+      "currentDate": "2026-11-27",
       "periods": {
         "1W": {
           "prevValue": 4870.0,
           "prevDate": "2026-11-23",
-          "changePoints": -99.0,
-          "changePct": -2.03
+          "changePoints": 26.0,
+          "changePct": 0.54
         },
         "1M": {
-          "prevValue": 6012.0,
-          "prevDate": "2026-10-28",
-          "changePoints": -1241.0,
-          "changePct": -20.64
+          "prevValue": 5938.0,
+          "prevDate": "2026-10-29",
+          "changePoints": -1041.0,
+          "changePct": -17.54
         },
         "3M": {
-          "prevValue": 6743.0,
-          "prevDate": "2026-08-25",
-          "changePoints": -1971.0,
-          "changePct": -29.24
+          "prevValue": 6808.0,
+          "prevDate": "2026-08-26",
+          "changePoints": -1912.0,
+          "changePct": -28.08
         }
       }
     },
@@ -8886,26 +8886,26 @@
       "id": "kosdaq",
       "label": "KOSDAQ",
       "currency": "KRW",
-      "currentValue": 666.0,
-      "currentDate": "2026-11-26",
+      "currentValue": 699.0,
+      "currentDate": "2026-11-27",
       "periods": {
         "1W": {
           "prevValue": 646.0,
           "prevDate": "2026-11-23",
-          "changePoints": 20.0,
-          "changePct": 3.08
+          "changePoints": 54.0,
+          "changePct": 8.29
         },
         "1M": {
-          "prevValue": 771.0,
-          "prevDate": "2026-10-28",
-          "changePoints": -106.0,
-          "changePct": -13.71
+          "prevValue": 753.0,
+          "prevDate": "2026-10-29",
+          "changePoints": -54.0,
+          "changePct": -7.18
         },
         "3M": {
           "prevValue": 827.0,
-          "prevDate": "2026-08-25",
-          "changePoints": -162.0,
-          "changePct": -19.54
+          "prevDate": "2026-08-26",
+          "changePoints": -128.0,
+          "changePct": -15.44
         }
       }
     }
